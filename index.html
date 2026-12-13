@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daily Picks: astro-ph.GA + astro-ph.CO</title>
 <style>
-  /* Rules copied from arXiv's listing page (static/browse/0.3.4/css/arXiv.css),
-     so this page reads like /list/astro-ph.GA/new. */
   body { margin: 0; padding: 0; background-color: #fff; color: #000;
          font-family: 'Lucida Grande', helvetica, arial, verdana, sans-serif; }
   a:link, a:visited, a:active { text-decoration: none; font-weight: normal; }
@@ -28,6 +26,8 @@
   .unreviewed { color: #b55c06; }
   .built { color: #666; font-size: 90%; margin-top: 3em; }
   @media (max-width: 600px) { dd { margin-left: 1em; } }
+  body { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  #dlpage dd { overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
@@ -71,13 +71,12 @@
   const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   const MO = ["January", "February", "March", "April", "May", "June", "July",
               "August", "September", "October", "November", "December"];
-  function fmtDate(iso, short) {      // "2026-11-02" -> "Monday, 2 November 2026" / "Mon, 2 Nov 2026"
+  function fmtDate(iso, short) {
     const [y, m, d] = iso.split("-").map(Number);
     const wd = WD[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
     return short ? `${wd.slice(0, 3)}, ${d} ${MO[m - 1].slice(0, 3)} ${y}` : `${wd}, ${d} ${MO[m - 1]} ${y}`;
   }
 
-  // small DOM helper; text always goes in as textContent (never parsed as HTML)
   function el(tag, attrs, ...kids) {
     const e = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs || {})) {
@@ -87,7 +86,6 @@
     return e;
   }
 
-  // one listing entry, same markup as arXiv's <dt>/<dd>
   function entry(p, n) {
     const dt = el("dt", {},
       el("a", { name: `${p.id}-item` }, `[${n}]`), " ",
@@ -143,7 +141,6 @@
     return sec;
   }
 
-  // ---- math: KaTeX -> native MathML, typeset per day when it scrolls near the viewport ----
   const KATEX_OPTS = {
     delimiters: [
       { left: "$$", right: "$$", display: true }, { left: "\\[", right: "\\]", display: true },
@@ -164,7 +161,6 @@
       }), { rootMargin: "1500px 0px" })
     : null;
 
-  // ---- page ----
   const links = document.getElementById("daylinks");
   D.days.slice(0, 5).forEach(d => links.append(el("li", {},
     el("a", { href: `#${d.date}` }, fmtDate(d.date, true)), ` (${d.papers.length})`)));
@@ -177,7 +173,6 @@
   });
   if (!D.days.length) box.append(el("p", {}, "No data yet: run `python arxiv_daily.py fetch` and `build`."));
 
-  // ---- "Recommended" tab: past papers of authors_past.md people, drawn with citations as weights ----
   const recBox = document.getElementById("recommended");
   const rec = D.recommended && Array.isArray(D.recommended.papers) ? D.recommended : { papers: [] };
   const rdl = el("dl", { id: "articles" });
@@ -185,7 +180,6 @@
   recBox.append(rdl);
   io ? io.observe(recBox) : typeset(recBox);
 
-  // tabs: #recommended shows the recommended list; any other hash (#daily, a date) the daily picks
   function showTab() {
     const onRec = location.hash === "#recommended";
     document.getElementById("daily").hidden = onRec;
@@ -197,7 +191,6 @@
   window.addEventListener("hashchange", showTab);
   showTab();
 
-  // external links (abs, pdf, html, authors) open in a new tab; in-page date links stay
   document.querySelectorAll('a[href^="http"]').forEach(a => {
     a.target = "_blank";
     a.rel = "noopener noreferrer";
