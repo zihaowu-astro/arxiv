@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Picks: astro-ph.GA + astro-ph.CO</title>
+<style>
+  /* Rules copied from arXiv's listing page (static/browse/0.3.4/css/arXiv.css),
+     so this page reads like /list/astro-ph.GA/new. */
+  body { margin: 0; padding: 0; background-color: #fff; color: #000;
+         font-family: 'Lucida Grande', helvetica, arial, verdana, sans-serif; }
+  a:link, a:visited, a:active { text-decoration: none; font-weight: normal; }
+  a:hover { text-decoration: underline; }
+
+  #content, #content-inner { margin: .7em; font-size: 90%; }
+  #dlpage dd { padding-bottom: 1em; }
+  #dlpage .meta { line-height: 130%; }
+  #dlpage dl#articles dt a { font-weight: bold; }
+  #dlpage .descriptor { display: inline; }
+  #dlpage .list-title .descriptor { display: none; }
+  #dlpage .list-title { font-size: large; font-weight: bold; margin: .25em 0 0 0; line-height: 120%; }
+  #dlpage .list-authors { font-weight: normal; font-size: 110%; }
+  #dlpage .list-comments { font-weight: normal; font-size: 90%; }
+  #dlpage .list-journal-ref { font-weight: normal; font-size: 90%; }
+  #dlpage .list-subjects { font-size: 90%; }
+  .primary-subject { font-weight: bold; }
+  #tabs a.active { font-weight: bold; color: #000; }
+  .unreviewed { color: #b55c06; }
+  .built { color: #666; font-size: 90%; margin-top: 3em; }
+  @media (max-width: 600px) { dd { margin-left: 1em; } }
+</style>
+</head>
+<body>
+<main>
+<div id="content"><div id="content-inner"><div id="dlpage">
+  <p id="tabs"><a href="#daily" id="tab-daily">Daily picks</a> |
+                <a href="#recommended" id="tab-rec">Recommended</a></p>
+  <div id="daily">
+    <h1>Astrophysics of Galaxies; Cosmology and Nongalactic Astrophysics</h1>
+    <ul id="daylinks"></ul>
+    <div id="days"></div>
+  </div>
+  <div id="recommended" hidden></div>
+  <p class="built" id="built"></p>
+</div></div></div>
+</main>
+
+<script src="papers.js"></script>
+<script src="vendor/katex.min.js"></script>
+<script src="vendor/auto-render.min.js"></script>
+<script>
+(function () {
+  const D = window.ARXIV_DAILY || { days: [], generated: "" };
+
+  const SUBJ = {
+    "astro-ph.GA": "Astrophysics of Galaxies", "astro-ph.CO": "Cosmology and Nongalactic Astrophysics",
+    "astro-ph.HE": "High Energy Astrophysical Phenomena", "astro-ph.SR": "Solar and Stellar Astrophysics",
+    "astro-ph.EP": "Earth and Planetary Astrophysics", "astro-ph.IM": "Instrumentation and Methods for Astrophysics",
+    "gr-qc": "General Relativity and Quantum Cosmology", "hep-ph": "High Energy Physics - Phenomenology",
+    "hep-th": "High Energy Physics - Theory", "hep-ex": "High Energy Physics - Experiment",
+    "hep-lat": "High Energy Physics - Lattice", "nucl-th": "Nuclear Theory",
+    "physics.plasm-ph": "Plasma Physics", "physics.comp-ph": "Computational Physics",
+    "physics.data-an": "Data Analysis, Statistics and Probability", "physics.atom-ph": "Atomic Physics",
+    "physics.chem-ph": "Chemical Physics", "physics.space-ph": "Space Physics",
+    "physics.flu-dyn": "Fluid Dynamics", "physics.ins-det": "Instrumentation and Detectors",
+    "stat.ML": "Machine Learning", "cs.LG": "Machine Learning", "stat.AP": "Applications",
+    "stat.ME": "Methodology", "stat.CO": "Computation", "cs.CV": "Computer Vision and Pattern Recognition",
+  };
+  const subj = c => (SUBJ[c] ? `${SUBJ[c]} (${c})` : c);
+
+  const WD = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const MO = ["January", "February", "March", "April", "May", "June", "July",
+              "August", "September", "October", "November", "December"];
+  function fmtDate(iso, short) {      // "2026-11-02" -> "Monday, 2 November 2026" / "Mon, 2 Nov 2026"
+    const [y, m, d] = iso.split("-").map(Number);
+    const wd = WD[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+    return short ? `${wd.slice(0, 3)}, ${d} ${MO[m - 1].slice(0, 3)} ${y}` : `${wd}, ${d} ${MO[m - 1]} ${y}`;
+  }
+
+  // small DOM helper; text always goes in as textContent (never parsed as HTML)
+  function el(tag, attrs, ...kids) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (k === "class") e.className = v; else e.setAttribute(k, v);
+    }
+    for (const k of kids) e.append(k);
+    return e;
+  }
+
+  // one listing entry, same markup as arXiv's <dt>/<dd>
+  function entry(p, n) {
+    const dt = el("dt", {},
+      el("a", { name: `${p.id}-item` }, `[${n}]`), " ",
+      el("a", { href: `https://arxiv.org/abs/${p.id}`, title: "Abstract", id: p.id }, `arXiv:${p.id}`),
+      p.kind === "cross" ? ` (cross-list from ${p.primary})` : "",
+      " [", el("a", { href: `https://arxiv.org/pdf/${p.id}`, title: "Download PDF" }, "pdf"),
+      ", ", el("a", { href: `https://arxiv.org/html/${p.id}`, title: "View HTML", target: "_blank",
+                      rel: "noopener noreferrer" }, "html"),
+      ", ", el("a", { href: `https://arxiv.org/format/${p.id}`, title: "Other formats" }, "other"), "]");
+
+    const authors = el("div", { class: "list-authors" });
+    p.authors.forEach((a, i) => {
+      if (i) authors.append(", ");
+      authors.append(el("a", { href: "https://arxiv.org/search/astro-ph?searchtype=author&query=" +
+                                     encodeURIComponent(a) }, a));
+    });
+
+    const meta = el("div", { class: "meta" },
+      el("div", { class: "list-title mathjax" }, el("span", { class: "descriptor" }, "Title:"), " " + p.title),
+      authors);
+    if (p.comments) meta.append(el("div", { class: "list-comments mathjax" },
+      el("span", { class: "descriptor" }, "Comments:"), " " + p.comments));
+    if (p.journal_ref) meta.append(el("div", { class: "list-journal-ref" },
+      el("span", { class: "descriptor" }, "Journal-ref:"), " " + p.journal_ref));
+    const subjects = el("div", { class: "list-subjects" }, el("span", { class: "descriptor" }, "Subjects:"), " ",
+      el("span", { class: "primary-subject" }, subj(p.primary)));
+    p.categories.filter(c => c !== p.primary).forEach(c => subjects.append("; " + subj(c)));
+    meta.append(subjects);
+
+    const abs = el("p", { class: "mathjax" });
+    p.abstract.split("\n\n").forEach((par, i) => { if (i) abs.append(el("br"), el("br")); abs.append(par); });
+    meta.append(abs);
+    return [dt, el("dd", {}, meta)];
+  }
+
+  function daySection(day) {
+    const sec = el("section", { id: day.date });
+    const h = el("h3", {}, `Showing new listings for ${fmtDate(day.date)}`);
+    if (!day.reviewed) h.append(" ", el("span", { class: "unreviewed" }, "(keyword pre-selection, not yet reviewed)"));
+    sec.append(h, el("div", { class: "paging" },
+      `Selected ${day.papers.length} of ${day.n_new + day.n_cross} entries`));
+
+    const dl = el("dl", { id: "articles" });
+    let n = 0;
+    for (const [kind, label, total] of [["new", "New submissions", day.n_new],
+                                        ["cross", "Cross submissions", day.n_cross]]) {
+      const ps = day.papers.filter(p => p.kind === kind);
+      if (!ps.length) continue;
+      dl.append(el("h3", {}, `${label} (showing ${ps.length} of ${total} entries)`));
+      ps.forEach(p => dl.append(...entry(p, ++n)));
+    }
+    sec.append(dl);
+    return sec;
+  }
+
+  // ---- math: KaTeX -> native MathML, typeset per day when it scrolls near the viewport ----
+  const KATEX_OPTS = {
+    delimiters: [
+      { left: "$$", right: "$$", display: true }, { left: "\\[", right: "\\]", display: true },
+      { left: "$", right: "$", display: false }, { left: "\\(", right: "\\)", display: false },
+    ],
+    output: "mathml", throwOnError: false, strict: "ignore",
+    macros: { "\\Msun": "M_\\odot", "\\msun": "M_\\odot", "\\micron": "\\mu\\mathrm{m}",
+              "\\kms": "\\mathrm{km\\,s^{-1}}", "\\lmstar": "\\log(M_\\star/M_\\odot)" },
+  };
+  function typeset(sec) {
+    if (sec.dataset.math || typeof renderMathInElement !== "function") return;
+    sec.dataset.math = "1";
+    try { renderMathInElement(sec, KATEX_OPTS); } catch (e) { console.warn(e); }
+  }
+  const io = "IntersectionObserver" in window
+    ? new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting) { typeset(e.target); io.unobserve(e.target); }
+      }), { rootMargin: "1500px 0px" })
+    : null;
+
+  // ---- page ----
+  const links = document.getElementById("daylinks");
+  D.days.slice(0, 5).forEach(d => links.append(el("li", {},
+    el("a", { href: `#${d.date}` }, fmtDate(d.date, true)), ` (${d.papers.length})`)));
+
+  const box = document.getElementById("days");
+  D.days.forEach(day => {
+    const sec = daySection(day);
+    box.append(sec);
+    io ? io.observe(sec) : typeset(sec);
+  });
+  if (!D.days.length) box.append(el("p", {}, "No data yet: run `python arxiv_daily.py fetch` and `build`."));
+
+  // ---- "Recommended" tab: past papers of authors_past.md people, drawn with citations as weights ----
+  const recBox = document.getElementById("recommended");
+  const rec = D.recommended && Array.isArray(D.recommended.papers) ? D.recommended : { papers: [] };
+  const rdl = el("dl", { id: "articles" });
+  rec.papers.forEach((p, i) => rdl.append(...entry(p, i + 1)));
+  recBox.append(rdl);
+  io ? io.observe(recBox) : typeset(recBox);
+
+  // tabs: #recommended shows the recommended list; any other hash (#daily, a date) the daily picks
+  function showTab() {
+    const onRec = location.hash === "#recommended";
+    document.getElementById("daily").hidden = onRec;
+    recBox.hidden = !onRec;
+    document.getElementById("tab-daily").className = onRec ? "" : "active";
+    document.getElementById("tab-rec").className = onRec ? "active" : "";
+    if (location.hash === "#recommended" || location.hash === "#daily") window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", showTab);
+  showTab();
+
+  // external links (abs, pdf, html, authors) open in a new tab; in-page date links stay
+  document.querySelectorAll('a[href^="http"]').forEach(a => {
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+  });
+
+  document.getElementById("built").textContent =
+    `Built ${D.generated.replace("T", " ")} from the arXiv listings (replacements not included).`;
+})();
+</script>
+</body>
+</html>
