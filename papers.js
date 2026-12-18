@@ -1,10 +1,908 @@
 window.ARXIV_DAILY = {
-"generated": "2026-12-16T19:43",
+"generated": "2026-12-18T08:52",
 "categories": [
 "astro-ph.GA",
 "astro-ph.CO"
 ],
 "days": [
+{
+"date": "2026-12-18",
+"reviewed": true,
+"n_new": 63,
+"n_cross": 15,
+"papers": [
+{
+"id": "2612.27346",
+"title": "Iron before its time: prompt Type Ia supernova enrichment in rapidly growing black hole hosts",
+"authors": [
+"Kohei Inayoshi",
+"Takumi Tanaka",
+"Hollis Akins",
+"Yuichi Harikane",
+"Seiji Fujimoto",
+"Mitsuru Kokubo",
+"Masafusa Onoue",
+"Changhao Chen",
+"Qinyue Fei",
+"Luis C. Ho",
+"Atsushi Hoshi",
+"Linhua Jiang",
+"Xiaojing Lin",
+"Zijian Zhang",
+"Naomi Carl",
+"Caitlin M. Casey",
+"Xuheng Ding",
+"Andreas L. Faisst",
+"John D. Silverman",
+"Jeyhan Kartaltepe",
+"Vasily Kokorev",
+"Sune Toft"
+],
+"abstract": "The JWST has uncovered a population of compact, abundant, high-redshift sources, known as little red dots (LRDs), likely associated with fast-growing black holes in small developing galaxies. Understanding their assembly is key to revealing the early coevolution of black holes and galaxies, but their faint and compact host galaxies are difficult to study directly. Chemical enrichment instead offers a unique probe of their stellar populations and assembly histories. In particular, the substantial iron enrichment observed in LRDs could arise from either Type Ia supernovae (SNe), implying prior star formation and delayed enrichment, or pair-instability supernovae (PISNe), pointing to a massive, young stellar population. The stable nickel-to-iron ratio is a powerful tool to distinguish the enrichment processes, as Type Ia SNe produce significantly more stable nickel relative to iron than PISNe. Here we report the first simultaneous detections of [Fe II]$\\lambda7155$ and [Ni II]$\\lambda7379$ in two individual LRDs at $2<z<4$, yielding [Ni/Fe] abundance ratios consistent with Type-Ia enrichment. We further detect both lines in a stacked spectrum of an independent LRD sample at $4<z<6$, extending this abundance pattern across the broader LRD population to the higher redshifts. A similar [Ni/Fe] abundance ratio is also found in a local LRD analog. These measurements imply that star formation in LRD host galaxies began sufficiently early for Type Ia SNe to contribute by the observed epochs, linking the chemical enrichment of LRDs to the formation environments of massive black hole seeds.",
+"comments": "38 pages, 8 figures, 2 tables",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.27363",
+"title": "RomanXYZ II: The discovery of a $z\\sim1$ LRD from the Roman Space Telescope Commissioning Data",
+"authors": [
+"Yichen Liu",
+"Yongda Zhu",
+"Xiaojing Lin",
+"Xiaohui Fan",
+"Fuyan Bian",
+"Fengwu Sun",
+"Zheng Cai",
+"Minghao Yue",
+"Jiani Ding",
+"Junyu Zhang",
+"Yang Sun",
+"Zheng Ma",
+"Katherine Panebianco",
+"Arshia Akhtarkavan",
+"George D. Becker",
+"Andrew J. Bunker",
+"Jaclyn B. Champagne",
+"Eiichi Egami",
+"Tim Eifler",
+"Fabian Hervas-Peters",
+"Yu-Hsiu Huang",
+"Zhiyuan Ji",
+"Xiangyu Jin",
+"Laura C. Keating",
+"Elisabeth Krause",
+"Yongming Liang",
+"Jianwei Lyu",
+"Emily Macbeth",
+"Sangeeta Malhotra",
+"Shude Mao",
+"Maria Pudoka",
+"Dávid Puskás",
+"James E. Rhoads",
+"Pierluigi Rinaldi",
+"Tristen Shields",
+"Wei Leong Tee",
+"Feige Wang",
+"Christopher N. A. Willmer",
+"Yunjing Wu",
+"Jiachuan Xu",
+"Jinyi Yang"
+],
+"abstract": "We report the discovery of a little red dot (LRD) at $z=1.0305$, RomanXYZ-J269-LRD1, from the first commissioning data release of the Nancy Grace Roman Space Telescope. Identified through a pilot search of broad-line candidates from Roman grism data in a $0.97$~deg$^2$area within the EDF-N field, RomanXYZ-J269-LRD1 exhibits all three defining observational characteristics of LRDs: a V-shaped rest-frame UV--optical spectral energy distribution (SED), a broad H$α$ emission line with an intrinsic FWHM of $2917\\pm62$~km~s$^{-1}$, and unresolved morphology in all seven Roman/WFI filters. Its broad H$α$ luminosity and optical continuum luminosity are broadly consistent with those previous identified at both lower and higher redshifts. Its optical-to-near-IR continuum has a characteristic pseudo-blackbody temperature of $2948\\pm102$~K. We estimate a conservative lower limit on the LRD number density of $8.4\\times10^{-8}$~cMpc$^{-3}$ over $0.59<z<1.86$, which follows evolutionary trends based on local and high-redshift detections. We predict that the Roman High Latitude Wide Area Survey will identify hundreds to thousands of LRDs with broad line spectroscopic redshifts. Our discovery demonstrates Roman's potential to bridge the observational gap between the abundant high-redshift LRD population and their rare local counterparts, enabling statistical studies of their cosmic evolution.",
+"comments": "11 pages, 4 figures, 1 table, to be submitted to ApJL",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.27364",
+"title": "RomanXYZ I. Galaxies and the Cosmic Web at Cosmic Noon from Roman Commissioning Grism Spectroscopy",
+"authors": [
+"Yongda Zhu",
+"Minghao Yue",
+"Jiani Ding",
+"Xiaohui Fan",
+"Eiichi Egami",
+"Tim Eifler",
+"Fabian Hervas-Peters",
+"Elisabeth Krause",
+"Christopher N. A. Willmer",
+"Laura C. Keating",
+"Arshia Akhtarkavan",
+"George D. Becker",
+"Andrew J. Bunker",
+"Jaclyn B. Champagne",
+"Yu-Hsiu Huang",
+"Zhiyuan Ji",
+"Xiangyu Jin",
+"Yongming Liang",
+"Xiaojing Lin",
+"Yichen Liu",
+"Jianwei Lyu",
+"Zheng Ma",
+"Emily Macbeth",
+"Sangeeta Malhotra",
+"Katherine Panebianco",
+"Maria Pudoka",
+"Dávid Puskás",
+"James E. Rhoads",
+"Pierluigi Rinaldi",
+"Tristen Shields",
+"Fengwu Sun",
+"Yang Sun",
+"Wei Leong Tee",
+"Feige Wang",
+"Jiachuan Xu",
+"Jinyi Yang",
+"Junyu Zhang"
+],
+"abstract": "We present a first look at galaxies and the cosmic web from grism observations of J269+65, a 1.09 deg$^{2}$ commissioning field of the Nancy Grace Roman Space Telescope. With our RomanXYZ pipeline, we measure robust emission-line redshifts for 8,408 galaxies and active galactic nuclei at $0.5<z<4.0$ and release photometric and emission-line catalogs. In the deep area, the median formal $5σ$ H$α$ line-flux limit is $4.0\\times10^{-17}$ erg s$^{-1}$ cm$^{-2}$. Among matched robust emitters with H$α$ or [O III] in the grism band, 97% of the redshifts agree with NIRSpec or DESI. The three-dimensional map reveals sheet-like walls of galaxies that span the field, along with candidate overdensities. We trace these structures with two galaxy samples, one selected by emission lines, with precise grism redshifts, and one selected by broadband photometry. The apparent relation between star formation and environment depends on the choice of tracer and on the scale over which we measure density. By repeating the density measurements in smaller fields, we find that identifying the galaxies in the densest environments requires a wide field, particularly when density is measured on scales of several comoving Mpc. Roman's precise redshifts and wide, contiguous coverage will allow surveys over more than 2,000 deg$^{2}$ to test these effects across many independent cosmic environments.",
+"comments": "Submitted to ApJ. 30 pages, 13 figures, 3 tables. Catalogs and code will be available at https://romanxyz.org",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.CO",
+"astro-ph.IM"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.27470",
+"title": "Searching for Water Masers in the Central Molecular Zone with SWAG",
+"authors": [
+"Dylan Ward",
+"Jürgen Ott",
+"David Meier",
+"Adam Ginsburg",
+"Tierra M. Candelaria",
+"Dana K. Baylis-Aguirre",
+"Nazar Budaiev",
+"Phillip G. Edwards",
+"Christian Henkel",
+"James M. Jackson",
+"Sergio Martin",
+"Elisabeth A. C. Mills",
+"Mark Morris",
+"Fabian Walter"
+],
+"abstract": "We present a catalog of 22 GHz H$_2$O masers detected with the Australia Telescope Compact Array as part of the Survey of Water and Ammonia in the Galactic Center (SWAG), covering the Central Molecular Zone (CMZ) at $\\sim \\! 0.9$ pc spatial and 0.4 km s$^{-1}$ spectral resolution. Using the $\\texttt{astrodendro}$ algorithm with a 5$σ$ threshold, we identify 593 maser sources and characterize their spectral properties with Gaussian fits. Cross-matching with multi-wavelength catalogs identifies 59 masers associated with young stellar objects (YSOs) and 248 with evolved stars (ESs). Additional associations include infrared (88), mid-infrared (38), submillimeter sources (20), NH$_3$ gas (13), dense cores (4), molecular clouds (6) and a small number of stellar and other counterparts (9) and 108 have no known counterpart.\n\nBoth YSO and ES masers are symmetrically distributed throughout the CMZ, in contrast to the molecular gas. For ES masers, this likely reflects orbital mixing, while for YSOs it may arise from line-of-sight projection effects or H$_2$O masers tracing more evolved stages. Using maser counts and lifetimes ($1.6-3.0\\times10^4$ yr), we estimate a low CMZ star formation rate of $\\dot{M} \\sim \\!0.008-0.069$ M$_{\\odot}$ yr$^{-1}$. A radio continuum estimate yields $\\dot{M} \\sim \\! 0.018$ M$_{\\odot}$ yr$^{-1}$, consistent with this range but likely a lower limit due to resolved-out emission. For ESs, correlations between mid-infrared color and H$_2$O wind speeds support a pulsation-enhanced, dust-driven wind mechanism. These results establish SWAG as the most complete H$_2$O maser survey of the CMZ to date.",
+"comments": "44 pages, 27 figures, and 7 tables",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.27541",
+"title": "The LUMINA Project: The Diversity of LyC Escape among the Sources of Reionization",
+"authors": [
+"Yuan Bian",
+"Aaron Smith",
+"Oliver Zier",
+"Mark Vogelsberger",
+"Xuejian Shen",
+"Rahul Kannan",
+"Lars Hernquist",
+"Ali Sadain"
+],
+"abstract": "In the 500 cMpc LUMINA simulation, the dominant sources of escaping stellar Lyman-continuum (LyC) photons shift from low-mass to massive halos during reionization, yet this transition is much less apparent in ultraviolet (UV) light. Tracing photons to $R_{200}$ without dust, we find that halos of $10^9$-$10^{10} M_\\odot$ supply 65% of the escaping photons at $z=11.93$. By $z=4.75$, halos above $10^{11} M_\\odot$ produce 66% of the stellar ionizing photons and supply 74% of those that escape. The growing ionizing output of stars drives a 23-fold increase in escaped emissivity despite a declining photon-weighted mean escape fraction. If we distribute the $z=4.75$ photon supply among halo masses in the proportions measured at $z=11.93$, while retaining the later escape fraction in each mass bin, 31% fewer photons escape. Smaller subvolumes can recover the mean escape fraction of massive halos yet underestimate the halo-to-halo scatter. Among $10^{10.5}$-$10^{11.5} M_\\odot$ halos at the later epoch, those with higher black-hole Eddington ratios have lower neutral hydrogen columns along stellar sightlines and higher stellar escape fractions. Weighted by escaping photons, the median halo mass in the full catalog rises roughly 200-fold between these epochs, while the corresponding median UV luminosity rises 50-fold intrinsically but only fourfold under an empirical attenuation law. Adding dust to the LyC calculation for the same sources and gas preferentially suppresses escape from massive halos and lowers the global escaped emissivity by 17% at $z=4.75$. A LyC luminosity cut favors clear sightlines through massive halos yet can lower the sample's mean escape fraction. Even when we use sky-averaged escape fractions, hosts that pass the luminosity cut along more sightlines carry greater weight.",
+"comments": "29 pages, 30 figures, 1 table. Please visit https://lumina-simulation.com for more details",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.CO"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.28514",
+"title": "Dual AGN Candidate in the Host of the Wide-Separation Lensed Quasar SDSS J1326+4806",
+"authors": [
+"Keren Sharon",
+"Hakon Dahle",
+"Michael D. Gladders",
+"Erik Solhaug",
+"Adi Foord",
+"Matthew B. Bayliss",
+"Aidan P. Cloonan",
+"Michael K. Florian",
+"Kate Napier",
+"Jane R. Rigby",
+"T. Emil Rivera-Thorsen",
+"Brian Welch"
+],
+"abstract": "The first space-based imaging of the wide separation lensed quasar SDSS J1326+4806 at redshift z = 2.078 reveals that its host is a spectacular face-on spiral galaxy. 0.63\" from the central quasar (1.42+/-0.09 kpc unlensed), appears a second barely resolved emission clump. Based on the high resolution space-based imaging and lensing analysis, we argue that the host galaxy of SDSS J1326+4806 harbors a candidate dual AGN, which, if confirmed, will be the closest-separation dual AGN known at z > 0.5, and the only dual AGN known that is gravitationally lensed. We present the first space-based lens model of the system, based on constraints from the resolved host galaxy and three other background lensed sources, from JWST and HST images and Keck spectroscopy. We report model-predicted magnifications (16.9 +1.4/-1.9, 9.6 +0.9/-1.0 for images A, B of the central lensed quasar, respectively), and predicted time delay (2450+/-160 days), which are consistent with the preliminary measurement from our ongoing monitoring campaign using the Nordic Optical Telescope. The strong photometric variability and long time delay offer an excellent future opportunity for precise mass measurement of the central supermassive black hole of SDSS J1326+4806 through reverberation mapping.",
+"comments": "15 pages, 9 figures, ApJ under review",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.28618",
+"title": "GA-NIFS: Unveiling Feedback, Environment and Black Hole Growth of Two Quasars at $z \\sim 6.5$ with the sRMS Technique",
+"authors": [
+"C. Prieto-Jiménez",
+"M. Perna",
+"S. Arribas",
+"I. Lamperti",
+"M. Marshall",
+"B. Rodríguez del Pino",
+"A. J. Bunker",
+"R. Maiolino",
+"H. Übler",
+"E. Bertola",
+"G. Cresci",
+"E. Parlanti",
+"B. Trefoloni",
+"L. Ulivi",
+"G. Venturi",
+"S. Zamora",
+"J. Álvarez-Márquez",
+"P. Álvarez-Martín",
+"E. Piconcelli",
+"L. Zappacosta"
+],
+"abstract": "We present JWST/NIRSpec Integral Field Spectroscopy (IFS) observations of HSC J0859+0022 and VDES J0224-4711, two type-1 quasars (QSOs) at redshifts 6.39 and 6.52, respectively, observed as part of the program 'Galaxy Assembly with NIRSpec IFS' (GA-NIFS). The observations cover the rest-frame optical spectra at a resolution of R$\\sim$2700. We performed a detailed emission-line analysis of the data cubes by applying the novel spatial root mean square (sRMS) technique, allowing a robust characterization of the narrow- and broad-line region properties. We analyzed the H$β$ and H$α$ emission lines to derive black hole masses of $\\rm M_{\\rm BH}=(4.2^{+9.0}_{-3.1}) \\times 10^{8}M_\\odot$ and $(3.4^{+9.1}_{-2.5}) \\times 10^{9}\\rm M_\\odot$, respectively. In the case of HSC J0859+0022, this value is one order of magnitude higher than the previously estimated using MgII. We characterized the ionized outflows in both sources, with H$β$-based mass outflow rates and kinetic powers of $150\\pm40$ $\\rm M_\\odot$yr$^{-1}$ and 0.002$\\rm L_{bol}$, respectively, for HSC J0859+0022, and $2550^{+750}_{-1520}$ $\\rm M_\\odot$yr$^{-1}$ and 0.1$\\rm L_{bol}$ for VDES J0224-4711. We performed QSO-host decomposition, revealing the presence of [OIII]-emitting sources likely associated with companion galaxies around both QSOs (with velocity shifts with respect to the QSO up to $\\approx$ $600$ km s$^{-1}$), providing new evidence of complex environments around these systems. These results highlight the power of NIRSpec IFS observations to simultaneously probe QSO hosts, their immediate environments, and the processes driving black hole growth and galaxy evolution at $z>6$.",
+"comments": "Submitted to A&A",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.28877",
+"title": "Cross-Simulation Generalisation of Galaxy-Based Reconstruction of the Patchy Distribution of Neutral Hydrogen during Reionization",
+"authors": [
+"Soumak Maitra",
+"Girish Kulkarni",
+"Vipul Arora",
+"Matteo Viel",
+"James S. Bolton",
+"Martin G. Haehnelt",
+"Laura Keating"
+],
+"abstract": "The recent demonstration that a three-dimensional U-Net, TORRCH, can reconstruct the patchy ionization field from mock galaxy surveys opens the prospect of observational reionization tomography, moving beyond constraints on the mean neutral hydrogen fraction. Crucial to this prospect, however, is the ability of such models to generalize across different astrophysical prescriptions. We test the cross-simulation generalization of TORRCH, trained on Sherwood-Relics, by applying it to the independent radiation-hydrodynamical simulation THESAN-1 at $z \\simeq 7$, without retraining or recalibration. Despite substantial differences in gas dynamics, galaxy formation, ionizing sources, radiative feedback and Ly$α$ emission modelling, joint reconstructions from Ly$α$ emitters (LAEs) and UV-selected galaxies achieve Pearson correlations with the true neutral hydrogen fraction field of 0.78 and 0.70 for deep and shallow samples, respectively, rising to 0.92 and 0.87 after Gaussian smoothing on $5\\,h^{-1}$ cMpc scales. These are comparable to the corresponding Sherwood-Relics values (0.95 and 0.85), while the shallow joint reconstruction outperforms its LAE-only counterpart (0.76). Both joint reconstructions broadly reproduce the power spectrum and the PDF of the neutral fraction. These results suggest a remarkable robustness of the spatial relationship between observable galaxy populations and the ionization field, strengthening prospects for reionization tomography with Subaru, JWST and Roman ahead of direct 21-cm imaging.",
+"comments": "8 pages, 3 figures, 2 tables. Submitted to The Astrophysical Journal Letters. Comments welcomed",
+"journal_ref": "",
+"categories": [
+"astro-ph.CO",
+"astro-ph.GA"
+],
+"primary": "astro-ph.CO",
+"kind": "new"
+},
+{
+"id": "2612.29003",
+"title": "Astrosat UV Deep field VI: A search for XUV disk candidates at $0.45\\lesssim z\\lesssim0.65$",
+"authors": [
+"Pushpak Pandey",
+"Kanak Saha",
+"Shyam N. Tandon"
+],
+"abstract": "Extended ultraviolet (XUV) emission is a key tracer of ongoing disk growth, yet direct detections beyond the local Universe remain scarce due to observational limitations and the lack of deep, high-resolution UV imaging. We present the first systematic search for XUV-disk candidates at intermediate redshifts. Using \\textit{AstroSat}/UVIT N242W-band imaging, probing rest-frame $\\sim1400$-$1600,\\textÅ$, from the JADES-DR2 and AUDF GOODS-South fields, we identify ten candidate XUV-disk galaxies in the redshift range $z = 0.45$-$0.65$. We employ a forward-modeling approach to infer their intrinsic UV surface brightness profiles, enabling robust measurements of disk scale lengths while accounting for the effects of the UVIT point-spread function, and identify potential UV clumps in their outer regions. While comparisons with PSF-matched HST and JWST observations do not reveal unambiguous UV excess in all cases, the derived structural properties and extended UV emission suggest that these systems are viable XUV-disk candidates at intermediate redshift. These results provide an initial step toward building statistically meaningful samples of XUV disks beyond the local Universe and highlight the importance of future deep UV surveys for understanding disk growth across cosmic time.",
+"comments": "17 pages, 12 figures, Accepted for Publication in The Astrophysical Journal",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.29068",
+"title": "A Pathfinder Study of High-$z$ Galaxies with Roman: Candidate GN-z11 Analogs at $z\\sim10$ and Luminosity Functions, Pairs, and Clustering at $z\\sim5-10$",
+"authors": [
+"Yongming Liang",
+"Yuta Kageura",
+"Masami Ouchi",
+"Yoshiaki Ono",
+"Tomokazu Kiyota",
+"Yongda Zhu",
+"Kentaro Nagamine",
+"Hidenobu Yajima",
+"Yuto Kuwayama",
+"Guochao Sun",
+"Yunjing Wu",
+"Xiaohui Fan",
+"Mingyu Li",
+"Sebastiano Cantalupo",
+"Minami Nakane"
+],
+"abstract": "We present a study of high-$z$ galaxies using commissioning imaging and grism spectroscopy from the Nancy Grace Roman Space Telescope in the Abell 3128, EDF-N, and COSMOS fields, covering 1.156 deg$^2$, supplemented by Euclid DR1 and other ancillary data. We select galaxies at $z\\sim5-10$ using F062 to F158 dropouts and photometric-redshift fits, evaluating the preference for high-$z$ over low-$z$ solutions with $Δχ^2\\equivχ^2_{\\rm low-z}-χ^2_{\\rm high-z}$, including tests against low-$z$ strong emission-line galaxies. We carefully remove dwarf stars using a combination of morphology, spectral energy distributions, and proper motions ($>0.024$ arcsec yr$^{-1}$) measured between the Roman and Euclid epochs, with the brightest dwarf candidate in Abell 3128 spectroscopically confirmed as a $\\sim1200$ K T dwarf by its Euclid grism spectrum. After visual inspection, we obtain 561 Lyman-break galaxy candidates at $z=4.8-10.2$. We identify two UV-luminous ($M_{\\rm UV}\\sim-21.5$), resolved sources with high-$z$ solutions statistically favored over standard low-$z$ templates ($Δχ^2=8-10$) at $z_{\\rm phot}=9.96-10.17$ as candidate analogs of GN-z11 found in Hubble and JWST observations. Using this sample, we constrain UV luminosity functions at $z\\sim6-10$ and angular correlation functions at $z\\sim6$. Our luminosity functions are broadly consistent with earlier measurements at $z\\sim6-7$ near $M_{\\rm UV}=-22$ and at $z\\sim10$. Exploiting Roman's resolution, we find no increase in the close-pair fraction at 2.2-5.6 kpc from UV-faint ($11.7\\pm4.1$%) to UV-bright ($3.0\\pm1.8$%) galaxies, whereas an increase is expected if mergers commonly drive high UV luminosities while both galaxies are resolved. Over the same fields, we find six megaparsec-scale density peaks of galaxies at $z\\sim6$ above the local $3σ$ level.",
+"comments": "40 pages, 21 figures. Catalog: https://doi.org/10.5281/zenodo.25297675",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.CO"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.29187",
+"title": "Bulge+Disk Morphology in Rest-frame UV and Optical: Size-Mass Relations Reveal Distinct Growth Paths for Star-forming and Quiescent Galaxies",
+"authors": [
+"Angelo George",
+"Ivana Damjanov",
+"Marcin Sawicki",
+"Stéphane Arnouts",
+"Lingjian Chen",
+"Guillaume Desprez",
+"Stephen Gwyn",
+"Thibaud Moutard",
+"Michele Pizzardo",
+"Anna Sajina",
+"Devin J. Williams"
+],
+"abstract": "We characterize the structural evolution of a mass-complete sample of 115,840 star-forming galaxies (SFGs) and 46,507 quiescent galaxies (QGs) at $0.1<z<0.85$, drawn from bulge+disk decompositions of 593,019 galaxies with $i\\leq23$ mag across the four CFHT CLAUDS and Subaru HSC-SSP Deep/UltraDeep fields ($18.6$ deg$^2$). We model both components in the rest-frame UV ($3000$ $\\mathring{A}$) and optical ($5000$ $\\mathring{A}$), the first statistical dual-wavelength analysis of the component size-mass relation, with sizes calibrated on mock galaxies injected into the survey images. At a fiducial mass of $M_{\\star}=5\\times 10^{10}~M_{\\odot}$, disks are larger than bulges by factors of $2.0-2.7$ in SFGs and $3.0-4.6$ in QGs, and both components are larger in SFGs than in QGs, more so for the bulges ($78-138\\%$) than the disks ($20-35\\%$). Measuring the size evolution as $R_{e}\\propto (1+z)^β$, SFG bulges grow roughly twice as fast as their disks at both wavelengths, and QG optical bulges about three times as fast, whereas the two QG components evolve at comparable rates in the rest-UV. As a cross-check, the global half-light radii recovered from our decompositions reproduce the single-Sérsic size evolution of our earlier work. These measurements locate the growth that global sizes could only infer. In SFGs the bulges and disks grow concurrently, and the faster bulge growth sets the global trend. In QGs the size growth is carried by the bulges rather than the disks, and we attribute it to minor mergers and accretion of predominantly old/metal-rich stars together with the influx of recently quenched 'newcomers'. We release the two-wavelength structural catalog along with this work.",
+"comments": "33 pages (+8 in appendix), 12 figures, 6 tables. Submitted to ApJ. Multiwavelength bulge+disk structural catalogs will be released upon acceptance",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.29400",
+"title": "Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints",
+"authors": [
+"Giorgio Tolomelli",
+"Marco Raveri",
+"Wayne Hu"
+],
+"abstract": "The standard cosmological analysis of the cosmic microwave background (CMB) models reionization as a step-like transition. We show that current data disfavor this model, and that the optical depth $τ$, which is degenerate with the amplitude of the primordial fluctuations, depends on the assumed ionization history. We perform a principal-component analysis of reionization, which assumes no functional form for its history between $5 < z< 30$, with CMB data from Planck, ACT and SPT-3G, and find $τ=0.063\\pm0.006$, of which $τ_8=0.013\\pm0.008$ comes from $z>8$ ($τ<0.074$ and $τ_8<0.026$ at the $95\\%$ confidence level). We provide the resulting posterior as a normalizing flow effective CMB likelihood that can constrain any model for the ionization history in this range, orders of magnitude faster than a Boltzmann solver. We also build a likelihood for current astrophysical constraints on the neutral hydrogen fraction and for the kinetic Sunyaev--Zel'dovich (kSZ) amplitude. As worked examples we constrain four reionization models with both likelihoods. The CMB alone does not distinguish them. With the astrophysical data and the kSZ amplitude, the standard step-like transition is disfavored at $2.5σ$ against a single transition that occurs significantly more slowly. Other, more flexible reionization histories, including ones with an additional early partial ionization, remain allowed: they keep $τ_8\\simeq0.006$-$0.007$, against $τ_8\\lesssim0.001$ for the single transitions, and improved data at $z>8$ can distinguish them.",
+"comments": "36 pages, 25 figures, comments welcome",
+"journal_ref": "",
+"categories": [
+"astro-ph.CO",
+"gr-qc"
+],
+"primary": "astro-ph.CO",
+"kind": "new"
+},
+{
+"id": "2612.29401",
+"title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
+"authors": [
+"Tariq Yasin",
+"Matt J. Jarvis",
+"Natalia Stylianou"
+],
+"abstract": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering. Modern analyses must increasingly incorporate beyond-two-point statistics, photometric-redshift uncertainties, complex survey masks and cosmic variance to achieve the required precision and accuracy, but these often render the likelihood intractable. We therefore develop a catalogue-level simulation-based inference framework. We populate N-body lightcones with a halo occupation distribution (HOD), assign the mock galaxies redshift bins from the population scatter between true and photometric redshift, and pass them through the survey mask. A neural posterior estimator then learns the posterior of the HOD parameters from the angular two-point function, projected k-nearest-neighbour (kNN) distributions and number density, measured exactly as on the catalogue data. We apply the framework to the deep COSMOS and XMM-LSS fields in four redshift bins over 0.25 < z < 1.5, fitting each field separately and then one HOD to both. Adding the kNN statistics shrinks the posterior volume in all fits, by a median factor of 3.6 in the joint survey fits, consistent with the gain in mocks. The kNN statistics add information mainly on the satellite parameters: in the samples with the lowest stellar-mass thresholds they measure the halo mass below which no satellite galaxies are hosted, which the angular clustering and number density alone barely constrain. Because the galaxy-halo connection model and the summary statistics enter only through the simulator, either can be replaced without changing the inference method. The framework can be applied directly to the deep fields of Euclid and LSST.",
+"comments": "18 pages, 11 figures",
+"journal_ref": "",
+"categories": [
+"astro-ph.CO",
+"astro-ph.GA"
+],
+"primary": "astro-ph.CO",
+"kind": "new"
+},
+{
+"id": "2612.29414",
+"title": "Secular Parallax beyond the Local Group from Resolved Stars in Gaia DR4",
+"authors": [
+"Tianqing Zhang",
+"Risa H. Wechsler"
+],
+"abstract": "The Sun's motion relative to distant matter makes galaxies appear to drift across the sky in a dipole pattern whose amplitude falls inversely with distance. This secular parallax offers a geometric measurement of our velocity relative to distant matter. It has not been detected beyond the Local Group, because the signal is small and galaxy nuclei are extended sources with poor astrometry. Here, we instead use the brightest stars of nearby galaxies, which are point sources that move with their host. From 1,183 candidates, we select 80 galaxies at 1.96-11.1 Mpc, separate their stars from the Milky Way foreground with a mixture model, and measure their proper motions from 13,041 member stars in Gaia DR4. Applied to M31, M33, and IC 10, the same pipeline agrees with most independent proper motions at the ~15 $μ$as/yr level. We fit the galaxy proper motions with a linear-theory template for the dipole expected from the Sun's motion relative to the Local Volume, and find an amplitude $A = 0.57 \\pm 0.33$, where $A = 1$ is expected. A dipole fit with a free direction gives 261 km/s toward $(l, b) = (100^\\circ, -61^\\circ)$, consistent within its large errors with the expected 311 km/s toward $(106^\\circ, -5^\\circ)$. The 95% upper limit on the secular-parallax amplitude, 110 $μ$as/yr Mpc, is 30 times below the Gaia DR2 limit. The result passes our validation tests and is stable under variations of the analysis. At $1.7σ$, we present this as tentative evidence for secular parallax beyond the Local Group and a proof of concept of the technique. Gaia DR5 should measure the same dipole at ~4$σ$.",
+"comments": "Main result on pages 8-9, comments welcome! Submitted to ApJ",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.29432",
+"title": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
+"authors": [
+"Helena Treiber",
+"Jenny E. Greene",
+"David J. Setton",
+"Raphael E. Hviding",
+"Anna de Graaff",
+"Gabriel Brammer",
+"Tim B. Miller",
+"Rachel Bezanson",
+"Nikko J. Cleri",
+"Andy D. Goulding",
+"Michaela Hirschmann",
+"Ivo Labbe",
+"Joel Leja",
+"Yilun Ma",
+"Jorryt Matthee",
+"Ian McConachie",
+"Rohan P. Naidu",
+"Pascal A. Oesch",
+"Rana Osman",
+"Yunchong Zhang"
+],
+"abstract": "JWST has extended black hole demographics at $z>3$ to faint broad-line AGN, but these samples are dominated by little red dots (LRDs), whose nature remains debated. How common are more typical broad-line AGN, and how does each population evolve? We present 105 broad-line AGN at $z>3.1$ from RUBIES. Combining its simple targeting function with injection-recovery tests, we measure completeness-corrected luminosity functions and LRD fractions over $3.1<z<7.3$. Our inclusive LRD selection recovers nearly all sources that published LRD selections would identify, leaving a clean sample of 46 non-LRD broad-line AGN. At broad $\\rm Hα$ luminosities of ${\\sim}2\\times10^{42}$-$10^{44}\\,{\\rm erg\\,s^{-1}}$, half ($54\\%\\pm9\\%$) of broad-line AGN are compact, and nearly all of these are LRDs. Thus, if LRDs are obscured compact blue AGN, the obscuring material must cover $\\gtrsim75\\%$ of sightlines. Quasars and galaxies grow more abundant from $z\\sim7$ to $z\\sim3$, but these broad-line AGN do not: the non-LRD density stays flat, and LRDs are 2.6 times more abundant at $4.6<z<7.3$ than at $3.1<z<4.6$ (${\\sim}2σ$). Even after removing LRDs from the broad-line sample, the number density is $\\sim$1 dex higher than extrapolated UV-selected quasar luminosity functions. However, it is comparable to the number density of MIRI-selected AGN in the narrow range of luminosity overlap, with potentially striking implications for the obscured fraction at moderate luminosity. These measurements are critical to understanding how LRDs relate to other broad-line AGN and offer a benchmark for models of early black hole growth.",
+"comments": "Submitted to ApJ. Comments welcome!",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.HE"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+}
+]
+},
+{
+"date": "2026-12-17",
+"reviewed": true,
+"n_new": 53,
+"n_cross": 21,
+"papers": [
+{
+"id": "2612.25312",
+"title": "BAQARO II: Reproducing Quasar Proximity Zones at $z\\approx6$ with Stochastic Lightcurves",
+"authors": [
+"Elia Pizzati",
+"Joseph F. Hennawi",
+"Joop Schaye",
+"Timo Kist",
+"Anna-Christina Eilers",
+"Frederick B. Davies",
+"Teodora-Elena Bulichi",
+"Jiamu Huang",
+"Silvia Onorato",
+"Xuejian Shen",
+"Zihao Wang"
+],
+"abstract": "The H I Ly$α$ proximity zones of $z\\approx6$ quasars are commonly used to estimate quasar lifetimes. Under a constant-luminosity (\"lightbulb\") model, typical zones imply lifetimes of $\\sim10^{6}$ yr and the smallest ones less than $10^{4}$ yr, far shorter than the time needed to grow their $\\gtrsim10^{9}\\,M_\\odot$ black holes. Flickering light curves can relieve this tension, but have been explored only with toy models or individual simulated quasars. Here we draw a quasar population from BAQARO, a semi-empirical model in which black hole accretion changes stochastically over a coherence time $τ$, calibrated on the quasar luminosity function, clustering and Eddington ratio distribution, independently of proximity zones. We replace BAQARO's stepwise light curves with damped random walks in the accretion rate (BAQARO-DRW), resolving kyr-scale fluctuations without changing the predicted quasar population. We propagate BAQARO-DRW light curves through radiative transfer along sightlines from a cosmological hydrodynamical simulation of the reionized intergalactic medium, and measure the zone sizes $R_\\mathrm{p}$ on the mock spectra. The model reproduces the observed $R_\\mathrm{p}$-luminosity relation, its scatter and its small-zone tail (goodness-of-fit $p\\approx0.3$). Because hydrogen at the zone edge re-equilibrates within $\\approx25$ kyr, $R_\\mathrm{p}$ traces the recent luminosity, and small zones mark recent brightening rather than short lifetimes. When $τ$ alone is varied at fixed black hole masses, the observed zones constrain the damping time of the accretion rate to be $\\approx0.05-2.5$ Myr, consistent with the value BAQARO infers from quasar demographics. Proximity zone sizes are thus set by the same stochastic accretion that grows black holes, and provide an independent measure of its coherence time.",
+"comments": "29 pages, 16 figures. Submitted to MNRAS. Code available at: https://github.com/eliapizzati/baqaro",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.CO"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.25331",
+"title": "Perspective Rotation in the Milky Way Satellite Galaxy Population",
+"authors": [
+"Andy Hicks",
+"Marla Geha"
+],
+"abstract": "We present a systematic treatment of perspective rotation in the Milky Way satellite population. Perspective rotation is the introduction of an apparent radial velocity gradient across a given stellar system, arising solely from an object's proper motion and angular extent. We describe and assess the magnitude of this effect for all known Milky Way satellite galaxies and globular clusters. We identify 22 satellite galaxies with greater than 0.5 km\\s perspective rotation gradients at the half-light radius; no globular clusters have perspective gradients greater than 0.45 km\\s. Based on both mock and measured radial velocities from the Keck DEIMOS stellar archive, we find that correcting for perspective rotation typically affects the inferred velocity dispersions by less than 3%, but can be as large as 20% in the case of the extended satellite Bootes III. Correcting for this effect significantly weakens evidence for a radial velocity gradient in Fornax dSph, while strengthening a gradient in Ursa Major II. To account for non-uniform radial coverage and ensure robust gradient detection, we recommend applying perspective corrections directly to individual stellar velocities prior to kinematic modeling, rather than subtracting a perspective rotation vector from a fitted gradient. We provide analytic expressions to apply perspective rotation corrections to individual stars. Given the improved velocity precision expected in upcoming radial velocity surveys, we recommend correcting for this subtle, but systematic, effect in all radial velocity measurements of individual stars for satellites within 250 kpc.",
+"comments": "17 pages, 7 figures, 3 tables, resubmitted to ApJ, software tool persprot available at https://github.com/ahicks778/persprot",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.25342",
+"title": "PFAC-z8: A Compact, UV-luminous Galaxy Candidate at $z\\approx8.7$ in the Roman PFAC Deep Field",
+"authors": [
+"Mingyu Li",
+"Roberto Maiolino",
+"Zheng Cai",
+"Sijia Cai",
+"Qiao Duan",
+"Bjorn H. C. Emonts",
+"Xiaohui Fan",
+"Ignas Juodžbalis",
+"Yongming Liang",
+"Xiaojing Lin",
+"Chenrui Ma",
+"Robert G. Pascalau",
+"Urvi Thakurdesai",
+"Yunjing Wu",
+"Zijian Zhang",
+"Shuying Zhou"
+],
+"abstract": "We report PFAC-z8, a luminous Lyman-break galaxy candidate at $z_{\\rm phot}=8.68^{+0.50}_{-0.35}$ discovered in deep commissioning images of the Nancy Grace Roman Space Telescope, in the field of its payload focus and alignment campaign (PFAC). It is one of the first $z>8$ galaxy candidates reported from Roman. It is detected at $S/N>50$ in F184, F158 and F129, drops out in F106, and is undetected in F087, implying a break of $>2.4$ mag. Photometric redshift fitting yields $P(z>8)=0.95$, and the low-redshift and brown-dwarf solutions are strongly disfavored. We measure $M_{\\rm UV}=-22.0\\pm0.1$ and a UV slope of $β=-2.3\\pm0.3$, implying an unobscured star formation rate of $\\approx20$-$30\\,M_\\odot\\,{\\rm yr^{-1}}$ and an indicative stellar mass of $\\sim10^{9.2}\\,M_\\odot$. If confirmed, PFAC-z8 would be among the most UV-luminous galaxies known beyond $z=8$, comparable to EGSY8p7 and brighter than GN-z11. It is also compact, with a half-light radius of 0.11 kpc, which is 4-10 times smaller than predicted by the size-luminosity relations measured at $z\\approx7-9$. Two-thirds of its light comes from a marginally resolved core, suggesting a central starburst in gas that has lost most of its angular momentum. Finding one such galaxy in the $\\sim0.37$deg$^2$ searched ($φ=4.0^{+9.2}_{-3.3}\\times10^{-7}$Mpc$^{-3}$mag$^{-1}$) is consistent with the bright end of the $z\\sim9$ UV luminosity function measured from the ground, HST and JWST, which predicts 0.5-2.5 such galaxies in this volume. PFAC-z8 shows that Roman can find such galaxies even in a single commissioning field, and planned full Roman surveys should find thousands, turning today's handful into a large statistical sample.",
+"comments": "12 pages, 4 figures, 2 tables; submitted",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.CO"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.25353",
+"title": "From Quenching to Fueling: How Supernova Feedback Shapes Black Hole Accretion in Galactic Nuclei",
+"authors": [
+"Kejian Chen",
+"Kohei Inayoshi"
+],
+"abstract": "The presence of overmassive black holes (BHs) at high redshifts requires their rapid growth phases, particularly in the early seeding epochs. However, cosmological, galaxy-scale simulations find that mass supply to the nucleus and sustained BH growth are severely quenched by supernova (SN) feedback, primarily because the dynamics of both accretion flows within the BH sphere of influence and individual SN remnants are not well resolved but are modeled with a sub-grid prescription. We perform three-dimensional, high-resolution hydrodynamical simulations of SN-driven, multi-phase accretion, explicitly resolving both the BH Bondi radius ($R_{\\rm Bondi}$) and the SN cooling and fadeaway radii ($R_{\\rm SN,cool}, R_{\\rm fade}$). We find that the impact of SN feedback is not universally suppressive but instead depends on the spatial scale contrast $R_{\\rm fade} / R_{\\rm Bondi}$ and the SN overlap factor $Q$. In low-density environments, SN remnants expand beyond the Bondi radius ($R_{\\rm fade} \\gtrsim 3R_{\\rm Bondi}$), producing highly variable inflow and, when overlapping, global outflows that suppress BH feeding. In dense environments, efficient cooling limits SN remnant expansion ($R_{\\rm fade} \\lesssim 3R_{\\rm Bondi}$), allowing accretion to persist. Strong SN feedback in this regime compresses the gas into dense cold structures that penetrate the hot medium, sustaining BH feeding and triggering compression-enhanced super-Eddington accretion. We further demonstrate that the accretion dynamics show approximate similarity for BH masses from $10^4 M_\\odot$ to $10^6 M_\\odot$ when the dimensionless parameters are fixed, extending our results to the cosmological growth of supermassive BHs. These findings provide a pathway for rapid BH growth in dense protogalactic nuclei and may explain the extreme nuclear environments inferred for a newly discovered population of little red dots.",
+"comments": "25 pages, 12 figures, 1 table",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.HE"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.25577",
+"title": "Supernova and AGN Feedback in Gas-Rich Galaxy Mergers at Cosmic Noon",
+"authors": [
+"William Groger",
+"Romain Teyssier"
+],
+"abstract": "We present a suite of simulations of idealized mergers of two gas-rich, Milky Way-mass galaxies at cosmic noon using the adaptive mesh refinement code RAMSES. Our suite employs four feedback prescriptions: supernovae (SN) only, Active Galactic Nuclei (AGN) only, and two combined models with varying SN energy, allowing us to identify the role of each mechanism in regulating galactic properties. In these gas-rich environments, we find the role of AGN feedback to be subdominant. The post-merger stellar mass is set almost exclusively by SN feedback, differing by only 1 per cent with and without AGN, despite the AGN injecting energy comparable to that of SN. Although most stars form in an initial burst before the galaxies interact, isolated control simulations show that the merger dominates star formation from just before the first pericentric passage onwards. Over this period, the stellar mass formed is 6 per cent higher with AGN than without, while doubling the SN energy reduces it by 60 per cent. Our explicitly resolved multiphase gas, spanning $10^2-10^9$ K, enables a self-regulating accretion cycle in which cold gas is funnelled to the galactic centre during pericentric passages, driving AGN activity that in turn heats and disperses the surrounding gas, suppressing further accretion. All simulations quench during the final inspiral. A post-starburst phase lasting 50-150 Myr follows the first pericentric passage, consistent with observed E+A galaxies. These results suggest that in gas-rich environments at cosmic noon, SN feedback is the primary regulator of stellar mass during major mergers.",
+"comments": "17 pages, 12 figures. Submitted to MNRAS",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.25589",
+"title": "Lyman-$α$ emitter clustering in 3 dimensions during the epoch of reionization: forecasts for the Nancy Grace Roman Space Telescope",
+"authors": [
+"Michael M. Wyatt",
+"Nikolaos Triantafyllou",
+"Steven R. Furlanetto",
+"Andrei Mesinger"
+],
+"abstract": "We compare the constraining power of various observational strategies possible with the Nancy Grace Roman Space Telescope on the global neutral fraction of the IGM $x_{\\rm HI}$ during the Epoch of Reionization using the 3-dimensional clustering of Lyman-$α$ emitters (LAEs). We forward model LAEs using a suite of \\texttt{21cmFAST} simulations. We focus our analysis on the Betti-0 curve, a fundamental summary statistic in persistent homology that characterizes the topology of a point set, which we have previously shown provides similar or better constraints compared with other popular summary statistics in a SILVERRUSH-like narrowband survey. We apply the Betti-0 curve and topological data analysis to the 3-dimensional clustering of LAEs for constraining reionization for the first time. Using our fiducial mock observations, we find that a 30 day exposure can can constrain $x_{\\rm HI}$ to within $\\lesssim 10\\%$ (in absolute terms), while 10 day exposures can constrain $x_{\\rm HI}$ to within $\\lesssim 20\\%$. In cases with less optimistic LAE number densities, 30 day exposures still constrain $x_{\\rm HI}$ to within $\\lesssim 15\\%$, while 10 day exposures only provide meaningful constraints if reionization is more than halfway complete. In either case, at fixed exposure times we find that smaller area, deeper surveys by Roman provide better constraints, despite the increased uncertainty due to cosmic variance. We also find that the Betti-0 curve provides up to $\\sim 20$--$30\\%$ (in relative terms) better constraints compared with the 2 point correlation function and void probability function. We show that the friends-of-friends clusters quantified by the Betti-0 curve have a correspondence with ionized bubbles, providing an intuitive interpretation of the Betti-0 curve and indicating that the Betti-0 curve and friends-of-friends clustering show promise as morphological constraints.",
+"comments": "27 pages, 13 figures",
+"journal_ref": "",
+"categories": [
+"astro-ph.CO"
+],
+"primary": "astro-ph.CO",
+"kind": "new"
+},
+{
+"id": "2612.25810",
+"title": "Multi-band Extended Emission in CEERS Little Red Dots",
+"authors": [
+"Xiaohan Zhao",
+"Xuheng Ding",
+"Yiyang Zhang",
+"A. J. Battisti",
+"Chang-Hao Chen",
+"Isa G. Cox",
+"Andreas Faisst",
+"Ghassem Gozaliasl",
+"Luis C. Ho",
+"Shuowen Jin",
+"Jeyhan Kartaltepe",
+"Kai Liao",
+"Zi-Jian Li",
+"Takumi S. Tanaka",
+"Bei You"
+],
+"abstract": "Little Red Dots (LRDs) may represent an early phase of black hole growth, with inferred black hole masses often exceeding expectations from local black hole--stellar mass relations. However, the stellar emission from their host galaxies remains poorly constrained. In this work, we investigate extended emission around 46 LRDs in the CEERS field using JWST/NIRCam imaging in six bands from F115W to F444W. We stack the residual images after subtracting the best-fit point sources and measure the extended-component photometry through two-dimensional image decomposition. The stacked residuals reveal extended emission in all six bands, with annular signal-to-noise ratios of approximately 4--15 and the strongest detection in F356W. The stacked extended-to-total flux ratio decreases monotonically from 0.57 in F115W to 0.26 in F444W. Fitting the stacked extended-component photometry at an adopted redshift of $z=6.11$ with a galaxy model yields $\\log_{10}(M_*/M_\\odot)=8.76^{+0.13}_{-0.19}$ and $A_V=0.53^{+0.25}_{-0.22}$. The galaxy model provides a better fit to the six-band photometry than the tested pure-nebular models constructed using the mean point-source spectral energy distribution (SED) of the CEERS LRDs, with a total $χ^2$ of 0.7 compared with 14.65--17.95 for the pure-nebular models. Our results favor a substantial contribution from stellar populations in the host galaxies of LRDs, although photoionized gas may also contribute to the extended emission.",
+"comments": "22 pages, 12 figures, 4 tables. Submitted to ApJ",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.26185",
+"title": "The Evolving Origin of Star-forming Clumps at $2<z<12$: Observational Constraints on Mergers and VDI with JWST/NIRCam Legacy Fields",
+"authors": [
+"Ryo Albert Sutanto",
+"Itsna Khoirul Fitriana",
+"Lucky Puspitarini",
+"Abdurrouf",
+"Irham Taufik Andika",
+"Muhammad Nur Ihsan Effendi",
+"Novan Saputra Haryana",
+"Ibnu Nurul Huda",
+"Anton Timur Jaelani",
+"Sultan Hadi Kusuma",
+"Dian P. Triani",
+"Hesti Retno Tri Wulandari",
+"Mochamad Ikbal Arifyanto",
+"Hakim Luthfi Malasan",
+"Yayan Sugianto",
+"Endang Soegiartini"
+],
+"abstract": "We investigate the demographics and formation mechanisms of clumpy galaxies at $2<z<12$. Using JWST/NIRCam imaging across $\\sim800$ arcmin$^2$ from five legacy fields (CEERS, GOODS-N, GOODS-S, PRIMER-UDS, and PRIMER-COSMOS), we identify rest-frame UV sub-kiloparsec clumps, yielding 9763 clumpy galaxies from 34432 galaxies. The clumpy fraction peaks at $\\sim55\\%$ during cosmic noon ($2<z<3$), declines toward earlier epochs, and generally increases with stellar mass. Clumpy galaxies tend to be more massive, with higher star formation rates (SFRs) and broader dust attenuation distributions. After matching in stellar mass and redshift, low-clump galaxies exhibit small SFR and specific SFR (sSFR) offsets ($\\sim0.1$ dex) relative to non-clumpy controls, while high-clump galaxies exhibit larger positive offsets where well constrained. The clumpy fraction increases with projected overdensity at $2<z<6$, even after accounting for stellar mass, sSFR, and redshift. We investigate clump origins using radial age gradients, clump-to-host stellar mass ratios, and merger-rate comparisons. Our results suggest a possible shift from a larger merger contribution at $z \\gtrsim 6$ toward greater in-situ disk fragmentation near cosmic noon. This interpretation is supported by the declining fraction of hosts with clumps above the adopted Toomre mass threshold toward lower redshifts and by inferred rates generally exceeding predicted major-plus-minor merger rates near cosmic noon. More frequent negative radial age gradients in massive hosts and their excess over predicted merger rates at $4.5 < z < 6$ suggest that this shift may occur earlier in more massive galaxies, although its timing remains uncertain.",
+"comments": "26 pages, 13 figures, 5 tables. Submitted to AAS Journals. Revised following the first round of peer review",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.26597",
+"title": "A Steep Positive Metallicity Gradient and Central Metal-bearing Outflows in the z=6.2 Starburst Galaxy J0217-0208",
+"authors": [
+"Mansi Gupta",
+"Ryan L. Sanders",
+"Yuichi Harikane",
+"Tucker Jones",
+"Richard Ellis",
+"Masami Ouchi",
+"Nicolas Laporte",
+"Guido Roberts-Borsani",
+"Harley Katz",
+"Kimihiko Nakajima",
+"Yoshiaki Ono"
+],
+"abstract": "We present a spatially resolved study of gas-phase metallicity, ionization, and kinematics of J0217-0208, a highly UV-luminous ($M_{\\rm UV}=-23.3$), compact starburst galaxy at $z=6.204$, using JWST/NIRSpec integral-field spectroscopy. Applying strong-line metallicity calibrations yields a steep positive metallicity gradient of $d\\mathrm{log(O/H)}/dr=+0.226\\pm0.023$ dex kpc$^{-1}$, confirmed in stacked annular-binned spectra and individual spaxels extending out to 2.84 kpc. This positive gradient is among the steepest reported at high redshift. A steep positive gradient is also recovered from four independent azimuthal quadrants. Direct electron-temperature metallicities agree with the strong-line estimates within the central 1.42 kpc, but auroral lines are not detected at larger radii and so cannot be used to independently constrain the full gradient. Rest-optical excitation diagnostics favor star formation as the dominant ionizing source, with no compelling evidence for an AGN. Broad [OIII]$\\lambda5008$ and H$α$ emission with intrinsic FWHM values of $\\approx500$ km s$^{-1}$, together with MgII absorption blueshifted by $389\\pm60$ km s$^{-1}$, establish the presence of a central, metal-bearing outflow. This outflow and the positive metallicity gradient coexist with gas kinematics indicating strong ordered rotation. These features favor a scenario in which the positive metallicity gradient is driven by preferential removal of enriched material from central regions by stellar feedback, potentially followed by reaccretion at larger radii. J0217-0208 may thus represent a short-lived phase of efficient metal redistribution following an intense central starburst, providing a view into intense baryon cycling during the epoch of reionization.",
+"comments": "24 Pages, 13 Figures, Plus Appendix",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.26719",
+"title": "A Statistical Analysis of Dust Attenuation in High-Redshift Galaxies Through CAPERS",
+"authors": [
+"Tim Dewachter",
+"Jean-Claude Bouret",
+"Denis Burgarella",
+"Pablo Arrabal Haro",
+"Davide Bevacqua",
+"Yingjie Cheng",
+"Mark Dickinson",
+"Callum T. Donnan",
+"Mauro Giavalisco",
+"Nimish P. Hathi",
+"Benne W. Holwerda",
+"Anton M. Koekemoer",
+"Ray A. Lucas",
+"Sara Mascia",
+"Laura Pentericci",
+"Borja Pérez-Díaz",
+"Anthony J. Taylor",
+"L. Y. Aaron Yung"
+],
+"abstract": "Dust attenuation laws in galaxies have been extensively studied in the low-redshift ($z<2$) Universe. However, JWST now allows us to probe the Universe at higher redshifts ($z>4$) and for larger samples, enabling such studies to be extended to the epoch of reionization. We study the evolution of attenuation tracers at different cosmic epochs, spanning $z = 4 - 11$. We investigate how the UV slope and attenuation curve slope evolve with redshift and what this reveals about dust in the early Universe. Using the CAPERS spectroscopic dataset, combined with JWST NIRCam, MIRI, HST, CFHT and Spitzer photometry, we investigate the results of SED fitting with CIGALE. After assessing the validity of these fits using independently measured spectral features, including the UV slope, emission lines and restframe FUV flux, we exploit the large size of our sample to study how the average galaxy dust attenuation changes with cosmic time. We find that both measured and intrinsic UV slopes become bluer with increasing redshift. The early Universe appears to be dominated by galaxies with flat attenuation curves, pointing towards a dust population dominated by SN-produced large dust grains. Combined with the large uncertainty on the intrinsic UV slope $β_0$ due to the stochasticity of Star Formation Histories at these epochs, we question if the usual $\\rm IRX - β_{UV}$ relations still serves as a reliable diagnostic in the high-z Universe.",
+"comments": "",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.26735",
+"title": "The MandelZoom project III: intermediate-mass black hole growth regulated by stellar feedback and AGN jets from accretion disc to circumgalactic scales",
+"authors": [
+"Eun-jin Shin",
+"Debora Sijacki",
+"Martin A. Bourne",
+"Matthew C. Smith",
+"Rosie Y. Talbot",
+"Sophie Koudmani"
+],
+"abstract": "Mounting observational evidence suggests that AGN feedback may be an important, yet theoretically largely overlooked, process in dwarf galaxies. To explore this emerging scenario, we present multi-scale hydrodynamical simulations of Blandford--Znajek jet feedback in an isolated dwarf galaxy hosting an intermediate-mass black hole (IMBH) and a nuclear star cluster (NSC). Our simulations resolve gas inflow from galactic scales to the self-gravity radius of the IMBH accretion disc ($\\lesssim 0.01$ pc) and self-consistently follow black hole (BH) accretion, spin evolution and jet feedback within the multiphase interstellar medium (ISM). The NSC promotes the formation of a cold circumnuclear disc, which keeps feeding the IMBH despite the sustained jet activity over 100 Myr. The jets carve low-density channels above the disc and inflate hot bipolar cavities that drive bow and lateral shocks, heating and pressurising the central few hundred parsecs. On larger scales, the jets transport energy into the circumgalactic medium (CGM), where jet-driven shock heating greatly exceeds that within the disc, driving warm-ionised and hot outflows with typical radial velocities of $10^3$--$10^4 {\\rm km\\,s^{-1}}$. Although star formation within the central kiloparsec is only weakly suppressed, jet feedback significantly alters the thermal state and kinematics of the ISM. The predicted nuclear radio emission places our jetted dwarf galaxy on the fundamental plane of BH activity. Our simulations provide predictions for jet radio emission, multiphase outflows and resolved ISM kinematics and turbulence that future observations with the SKA, the ELT and NewAthena may be able to test.",
+"comments": "23 pages, 13 figures, submitted to MNRAS",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.27077",
+"title": "Evidence for the Redshift Evolution of Fast Radio Burst Host Dispersion Measures from Hydrodynamical Simulations and Observations",
+"authors": [
+"Ralf M. Konietzka",
+"Daniel J. Eisenstein",
+"Vadim A. Semenov",
+"Oliver Zier",
+"Liam Connor",
+"Volker Springel",
+"Romeel Davé",
+"Lars Hernquist"
+],
+"abstract": "The host contribution to fast radio burst (FRB) dispersion measures (DMs) is usually treated as a nuisance term that stays constant in the rest frame of each source. Here, we examine the FRB host DM evolution across the hydrodynamical simulations TNG, Illustris, and Simba. Contrary to the common assumption, we find that the host DM evolves strongly with redshift and depends on the baryonic feedback model. Both the median and width of the signal follow a broken power law in redshift, exhibiting a single slope below $z \\simeq 1$ in all three suites. This is in tension with a non-evolving rest-frame host DM, which implies an observed signal that decreases with redshift following a power-law slope of $-1$. We show that stronger feedback produces systematically steeper evolutions and lower amplitudes. The host DM is dominated by halos with masses of $10^{11}$-$10^{12.5}\\,\\mathrm{M}_{\\odot}$ for FRBs tracing young stellar populations, and $10^{11}$-$10^{14}\\,\\mathrm{M}_{\\odot}$ for FRBs tracing older ones. The choice of the progenitor population matters little in Illustris and moderately in TNG, while in Simba, tracing older stellar populations produces a much more extended high-DM tail. We further demonstrate that the star formation rate of the host galaxy provides a good approximation for the host DM. Using localized FRBs, we constrain the mean host DM evolution, finding a slope $β= 0.08 \\pm 0.68$ in the observer frame at redshift $0.3$, which corresponds to $1.08$ in the FRB rest frame. This assumes a fixed cosmic fraction of dispersive electrons, the dominant systematic uncertainty in our study.",
+"comments": "",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA",
+"astro-ph.CO"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.27122",
+"title": "Uncovering the intergalactic medium temperature in quasar proximity zones during reionisation with machine learning",
+"authors": [
+"Fiona Sawyer",
+"James S. Bolton",
+"Luke Conaboy",
+"George D. Becker",
+"Frederick B. Davies",
+"Martin G. Haehnelt",
+"Laura C. Keating",
+"Girish Kulkarni",
+"Ewald Puchwein"
+],
+"abstract": "The thermal state of the intergalactic medium (IGM) offers a complementary, indirect probe of the timing of reionisation and the spectral shape of the ionising sources. However, measurements of the IGM temperature during hydrogen reionisation are complicated by a lack of Ly$α$ transmission in the general IGM. In this work we therefore develop and test a deep-learning framework to make field-level inferences of the IGM temperature and density within the proximity zones of quasars towards the end of reionisation. Our network can successfully recover these parameters at high resolution and with a precision comparable to earlier work using traditional summary statistics. We also assess the performance of the network when dealing with the range of systematic uncertainties expected in observed spectra and test our modelling assumptions used in the construction of the training dataset. We find that accurate noise modelling is important, whereas continuum errors have only a small effect on our overall predictions. Our tests also highlight the critical need for a wide range of IGM thermal histories within a training dataset before accurate predictions can be made using observational data.",
+"comments": "Submitted to MNRAS; 19 pages, 15 figures",
+"journal_ref": "",
+"categories": [
+"astro-ph.CO"
+],
+"primary": "astro-ph.CO",
+"kind": "new"
+},
+{
+"id": "2612.27156",
+"title": "Probing Baryonic Feedback with Fast Radio Bursts: Forward Modeling Dispersion Measures across Hydrodynamical Simulations",
+"authors": [
+"Ralf M. Konietzka",
+"Daniel J. Eisenstein",
+"Vadim A. Semenov",
+"Oliver Zier",
+"Liam Connor",
+"Volker Springel",
+"Romeel Davé",
+"Lars Hernquist"
+],
+"abstract": "By tracing the ionized gas density, fast radio burst (FRB) dispersion measures (DMs) open a new window on baryonic feedback models in cosmological simulations. Forward modeling the FRB host and cosmic web DMs in TNG, Illustris, and Simba, we show that the shape of the DM distribution is a sensitive diagnostic of feedback. Stronger feedback, as in Illustris and Simba, removes baryons from halos more efficiently and results in a smaller cosmic DM variance and a lower host DM than the moderate feedback in TNG. Within the cosmic web, diffuse gas carries most of the mean DM, foreground halos of $10^{12}$-$10^{13.5}\\,\\mathrm{M}_{\\odot}$ dominate the distribution width, and more massive halos populate the high-DM tail. We compare the simulations with localized FRBs using a direct, model-agnostic approach and an indirect decomposition approach based on a new model for the cosmic DM distribution, $p(\\mathrm{DM}|z)$. For $10^{11}$-$10^{12.5}\\,\\mathrm{M}_{\\odot}$ halos, probed by the host, TNG provides an upper bound on the amount of ionized gas. For $10^{12}$-$10^{13.5}\\,\\mathrm{M}_{\\odot}$ halos, the cosmic DM distribution is consistent with TNG ($<1σ$), but disfavors the stronger gas redistribution in Simba and Illustris at $2$-$3σ$, and a no-feedback scenario at $3σ$. Constraints above $10^{13.5}\\,\\mathrm{M}_{\\odot}$ remain uncertain, as they depend on the sparsely sampled high-DM tail and the assumed distribution shape. We attribute the previously reported preference for strong feedback to modeling choices that are not supported by the simulations. Our results establish FRBs as a direct probe of baryonic feedback across a broad halo mass range, complementary to kSZ and X-ray observations.",
+"comments": "",
+"journal_ref": "",
+"categories": [
+"astro-ph.CO"
+],
+"primary": "astro-ph.CO",
+"kind": "new"
+},
+{
+"id": "2612.27213",
+"title": "A New Window on Cosmic Dawn: UV-Bright Galaxies in the First Roman Observations",
+"authors": [
+"Vasily Kokorev",
+"John Chisholm",
+"Steven L. Finkelstein",
+"Pierluigi Rinaldi",
+"Lukas J. Furtak",
+"Hakim Atek",
+"Danielle A. Berg",
+"Michael Boylan-Kolchin",
+"Maya H. Debski",
+"Seiji Fujimoto",
+"Michelle Jecmen",
+"Kristen B. ~W. McQuinn",
+"Julian B. Muñoz",
+"Anthony J. Taylor",
+"Francesco Valentino"
+],
+"abstract": "The rarest and most luminous galaxies at cosmic dawn offer a unique window into the physical processes governing the early assembly of galaxies and their supermassive black holes. The unexpected abundance of luminous galaxies revealed by JWST has challenged our understanding of these processes, yet establishing the nature of this population requires cosmological volumes far exceeding those probed by existing surveys. Using just 37 hours of commissioning imaging with the Wide Field Instrument on the Nancy Grace Roman Space Telescope, we search for luminous galaxies at $z\\sim8-11$ across $0.90$ deg$^2$ in the Draco and Abell 3128 fields, covering nearly half the area surveyed by extragalactic JWST/NIRCam imaging over its first four years of operations. Beyond its remarkable survey efficiency, the extended near-infrared wavelength coverage of Roman compared to HST provides crucial leverage in distinguishing $z\\sim8-10$ galaxies from contaminants. We identify 65 galaxy candidates spanning $M_{\\rm UV}=-22.7$ to $-19.3$, rivaling the most luminous galaxies discovered by JWST at comparable redshifts. Our measurements of the UV luminosity function agree remarkably well with those from JWST and ground-based surveys, independently supporting the excess of UV-bright galaxies at $z\\sim10$ relative to pre-JWST theoretical expectations. We spatially resolve more than half of our candidates, with several of the brightest systems exhibiting irregular morphologies or close companions, making them compelling targets for spatially resolved spectroscopy with JWST. While JWST opened the frontier of galaxy formation, Roman is poised to discover the rarest and most-luminous galaxies at cosmic dawn further advancing our theories of black hole and galaxy formation.",
+"comments": "19 pages, 9 figures, 4 tables. Submitted to ApJL",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.27221",
+"title": "JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields",
+"authors": [
+"Daniel K. Magee",
+"Pablo G. Perez-Gonzalez",
+"Garth D. Illingworth",
+"James S. Dunlop",
+"Norman A. Grogin",
+"Derek J. McLeod",
+"Rebecca A. A. Bowler",
+"Adam C. Carnall",
+"Fergus Cullen",
+"Mark Dickinson",
+"Callum T. Donnan",
+"Richard S. Ellis",
+"Henry C. Ferguson",
+"Adriano Fontana",
+"Allison Kirkpatrick",
+"Anton M. Koekemoer",
+"Charlotte A. Mason",
+"Ross J. McLure",
+"Casey Papovich",
+"Paola Santini",
+"Omar Almaini",
+"Micaela Bagley",
+"Ryan Begley",
+"Rychard Bouwens",
+"Philip N. Best",
+"Gabriel Brammer",
+"Malcolm N. Bremer",
+"Marco Castellano",
+"Yingjie Cheng",
+"Sam E. Cutler",
+"Romeel Dave",
+"Pratika Dayal",
+"Kenneth J. Duncan",
+"Andrea Ferrara",
+"Steven L. Finkelstein",
+"Jonathan P. Gardner",
+"Simona Gallerani",
+"Mauro Giavalisco",
+"Massissilia L. Hamadouche",
+"Yuichi Harikane",
+"Guillaume Hewitt",
+"Isaac J. B. Holst",
+"Intae Jung",
+"Sadegh Khochfar",
+"Dale D. Kocevski",
+"Nicolas Laporte",
+"Ray A. Lucas",
+"Benjamin Magnelli",
+"David T. Maltby",
+"Emiliano Merlin",
+"Bo Milvang-Jensen",
+"Pascal A. Oesch",
+"Masami Ouchi",
+"Camilla Pacifici",
+"Molly Peeples",
+"Laura Pentericci",
+"Corey Pirie",
+"Nor Pirzkal",
+"Alexandra Pope",
+"John P. Pye",
+"Naveen A. Reddy",
+"Brant E. Robertson",
+"Alice E. Shapley",
+"Renske Smit",
+"Rachel S. Somerville",
+"Mauro Stefanon",
+"Laurence Tresse",
+"Tikkanen V. Tuomo",
+"Paul P. van der Werf",
+"Katherine E. Whitaker",
+"Stephen M. Wilkins",
+"Callum Witten",
+"Gillian S. Wright",
+"Stuart Wyithe",
+"Aaron L. Y. Yung"
+],
+"abstract": "We have submitted to the Barbara A. Mikulski Archive for Space Telescopes (MAST) the final imaging data release for the {\\it JWST} PRIMER (Public Release IMaging for Extragalactic Research) project (\\jwst{} program GO-1837) covering the central (i.e. {\\it HST} CANDELS) regions of the equatorial COSMOS and UDS extragalactic survey fields. The release combines exposures from \\jwst{}'s Near Infrared Camera (NIRCam) and its Mid-Infrared Instrument (MIRI), taken between July 2022 and July 2024. The PRIMER NIRCam dataset includes 8 bands (F090W, F115W, F150W, F200W, F277W, F356W, F410M and F444W) of wide/deep near-infrared imaging over an area of $\\simeq 157$~arcmin$^2$ in the COSMOS survey region and $\\simeq281$ arcmin$^2$ in the UDS survey region. The PRIMER MIRI dataset provides 2 bands (F770W and F1800W) of mid-infrared imaging covering $\\simeq 121$ arcmin$^2$ in the COSMOS field and $\\simeq 151$ arcmin$^2$ in the UDS field. The combined survey area with overlapping NIRCam+MIRI (i.e. 10-band {\\it JWST}) imaging is $\\simeq 230$ arcmin$^2$. The data have been released at https://archive.stsci.edu/prepds/primer/ with a common astrometric reference frame tied to Gaia DR3. We provide one image mosaic per filter with a resolution of 30\\,mas per pixel for the NIRCam imaging and 60\\,mas per pixel for the MIRI imaging. We also include matching (in dimensions and scale) re-reduced {\\it HST} ACS/WFC and WFC3/UVIS/IR mosaics covering the areas of the PRIMER NIRCam imaging.",
+"comments": "Submitted to ApJS. The PRIMER HLSP data submission to MAST is in process. It is an iterative process with the MAST team to upload such a large dataset (~400GB) and it is expected that it will not be completed until early in 2027",
+"journal_ref": "",
+"categories": [
+"astro-ph.CO"
+],
+"primary": "astro-ph.CO",
+"kind": "new"
+}
+]
+},
 {
 "date": "2026-12-16",
 "reviewed": true,
@@ -739,561 +1637,6 @@ window.ARXIV_DAILY = {
 "physics.plasm-ph"
 ],
 "primary": "astro-ph.IM",
-"kind": "cross"
-}
-]
-},
-{
-"date": "2026-12-11",
-"reviewed": true,
-"n_new": 46,
-"n_cross": 28,
-"papers": [
-{
-"id": "2612.15649",
-"title": "Following the blast: the impact of resolved supernovae on the ISM of high-redshift galaxies in the VESTRAL simulations",
-"authors": [
-"Bipradeep Saha",
-"Annalisa Pillepich",
-"Matthew C. Smith",
-"Dylan Nelson",
-"Ravishankar Anirudh",
-"Akanksha Kapahtia",
-"Simon C. O. Glover",
-"Ralf S. Klessen"
-],
-"abstract": "Supernovae (SNe) are expected to be a primary driver of the thermodynamics of the interstellar medium (ISM), yet how they shape the multiphase ISM of the first galaxies is largely unconstrained. We address this with VESTRAL, star-by-star cosmological zoom-in simulations of low-mass galaxies at $z > 5.5$, with $\\sim3\\,M_\\odot$ baryonic mass resolution. At this resolution, $87-100$ per cent of SNe have a well-resolved Sedov-Taylor phase, and more than half explode in diffuse gas. With Lagrangian tracers, we follow the gas initially within 50 pc of SNe. Around the first SN of each galaxy, in a still pristine ISM at $z=8-17$, a hot phase ($T > 10^{4.5}$ K) appears within a few Myr: it holds only a few per cent of the mass of this tracked gas, but most of its energy, and moves $5-10$ times faster than the cool gas. The cool and warm outflowing gas is always heated to at least $\\sim10^4$ K, while at later times about half of it has been through a hot phase and cooled again. Stacking the gas around many SN clusters across cosmic time, we find that dense gas is dispersed into a warm-hot phase that then cools within a few Myr, whereas diffuse hot gas evolves slowly over tens of Myr and settles in the $\\sim10^4$ K warm phase until it is re-compressed and cools. Galaxy-wide, the velocity dispersions of cold, warm and hot gas peak before, during and $\\sim10$ Myr after SN bursts, respectively. SNe thus shape not only the thermal state but also the motions of the ISM of the first galaxies, with implications for their observed velocity dispersions and bursty star formation.",
-"comments": "Submitted to MNRAS. Fifth of a series of papers on VESTRAL (see previous and upcoming papers, starting from arXiv:2612.06398). All comments are welcome",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.15670",
-"title": "From Halos to Galaxies. XIV: Why Central Pure Disk Galaxies Survive: Halo Mass, Disk Stability, and Weak Quenching Pathways",
-"authors": [
-"Xingye Zhu",
-"Yingjie Peng",
-"Dingyi Zhao",
-"Luis C. Ho",
-"Houjun Mo",
-"Fangzhou Jiang",
-"Alvio Renzini",
-"Xiaohu Yang",
-"Qiusheng Gu",
-"Feng Yuan",
-"Xi Kang",
-"Hao Fu",
-"Kai Wang",
-"Song Huang",
-"Peng Wang",
-"Jing Dou",
-"Zeyu Gao",
-"Yukun Liu",
-"Roberto Maiolino",
-"Canpo Su",
-"Bitao Wang",
-"Yu-Chen Wang",
-"Bingxiao Xu",
-"Kunyao Zhao"
-],
-"abstract": "Pure disk (bulgeless) galaxies are structurally extreme systems whose origin remains unclear in hierarchical galaxy formation. We investigate central pure disk galaxies in the local Universe using Sloan Digital Sky Survey data and improved machine learning halo mass estimates that are consistent with the distinct stellar-to-halo mass relations of star-forming and quiescent central galaxies independently established by weak gravitational lensing. Defining pure disks operationally by a bulge-to-total stellar mass ratio B/T < 0.1, we find that pure disk galaxies constitute ~14.2% of central galaxies with $M_* > 10^{9.5} M_\\odot$, and are overwhelmingly star-forming, with only ~3% being quenched. They lie on the star-forming main sequence and follow the same stellar-to-halo mass relation as the general population of star-forming central galaxies, showing no excess in baryon-conversion efficiency. However, their survival depends strongly on halo mass and stellar-to-halo mass ratio. Only 2.2% of central pure disks reside in halos above $M_\\mathrm{h} \\sim 10^{12.1} M_\\odot$, and their fraction among star-forming centrals falls below 4% above this scale or $M_*/M_\\mathrm{h} \\gtrsim 10^{-1.4}$, close to the characteristic scales predicted for hot-halo formation and global disk instability. At fixed stellar or halo mass, their fraction depends only weakly on local environment. We conclude that central pure disks do not represent a distinct mode of galaxy formation in terms of star formation or baryon-conversion efficiency, but instead form the bulgeless survival tail of the central star-forming population: systems that avoided efficient bulge growth and remain difficult to quench because bulge-related and environmental quenching pathways are weak at certain halo conditions.",
-"comments": "21 pages, 7 figures. Accepted for publication in The Astrophysical Journal",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.15675",
-"title": "The Cosmic Ultraviolet Baryon Survey (CUBS) XI: Enriched multi-phase gas beyond the virial radius of a $\\log M_\\star/M_\\odot \\approx 8.4$ dwarf galaxy at $z=0.57$",
-"authors": [
-"Nishant Mishra",
-"Sean D. Johnson",
-"Gwen C. Rudie",
-"Hsiao-Wen Chen",
-"Zhijie Qu",
-"Claude-André Faucher-Giguère",
-"Sebastiano Cantalupo",
-"Jonathan Stern",
-"Alexander Beckett",
-"Mandy C. Chen",
-"David DePalma",
-"Sayak Dutta",
-"Suyash Kumar",
-"Zhuoqi Will Liu",
-"Fakhri S. Zahedy"
-],
-"abstract": "The shallow potential wells of star-forming dwarf galaxies make them sensitive probes of the feedback thought to regulate galaxy growth. Highly ionized O VI absorption, detected out to and beyond the virial radius, accounts for a dominant share of their metal budgets. The physical conditions of this gas, however, remain poorly constrained. Here, we study the enriched CGM of an isolated, star-forming field dwarf at $z=0.5717$ with a stellar mass $\\log M_\\star/M_\\odot=8.4\\pm0.1$ and a star formation rate $\\approx0.5$ dex above the star-forming main sequence, probed by a background quasar sightline at $d_{\\rm proj}=93$ kpc, beyond its virial radius. Using quasar spectroscopy from the Cosmic Ultraviolet Baryon Survey (CUBS), we constrain the dwarf's CGM in H I Lyman-series absorption; intermediate ions C III and Si IV; and kinematically aligned but more highly-ionized C IV, O IV, and O VI, while C II, Si II, and N II are undetected. No realistic single-phase photoionization solution reproduces all the observed column densities. A cool, photoionized phase ($\\log n_{\\rm H}/{\\rm cm^{-3}}=-3.20\\pm0.47$, $\\log T/{\\rm K}\\approx4.3$) accounts for the H I, C III, and Si IV at sub-solar abundances (${\\rm [C/H]}=-1.15^{+0.51}_{-0.36}$ and ${\\rm [α/H]}=-1.18^{+0.40}_{-0.33}$), consistent with the ISM of dwarfs of comparable mass. The O VI and C IV require a separate, more highly-ionized phase, plausibly near the virial temperature and collisionally ionized. An O VI-bearing phase in pressure equilibrium with the cool phase must either hold nearly all the oxygen the galaxy has produced or be exposed to a local soft X-ray field; the alternative is a denser phase with continuous heating.",
-"comments": "Accepted for publication in ApJ. 23 pages, 6 figures, 2 tables",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.15678",
-"title": "Chaos at cosmic dawn: Constraining mass- and redshift-dependent stochasticity with high-redshift UV luminosity functions",
-"authors": [
-"Emily Bregou",
-"Michael Boylan-Kolchin",
-"Julian B. Muñoz"
-],
-"abstract": "The James Webb Space Telescope (JWST) has found an overabundance of bright galaxies at redshifts $z>10$ compared to pre-launch predictions. One plausible solution is increased stochasticity in early galaxy formation: common, low-mass galaxies can temporarily be much brighter than their time-averaged luminosity through episodes of high star formation. We develop an analytic model to investigate the mass and redshift dependencies of stochasticity, parameterized as $σ_{\\rm{UV}}$, required to explain the galaxy UV luminosity function (UVLF) for $z=4-12.5$. We find that increasing stochasticity at $z\\gtrsim8$ explains the data without evolving star formation efficiency or modifying dust properties. Additionally, the UVLF data show no preference for mass-dependent stochasticity. When extending our models to earlier times, we find that $σ_{\\rm{UV}}$ must be smaller than 1.6 mag so as not to overpredict the UVLF at $z \\sim 16$, indicating a possible ceiling on variability. We also demonstrate how measurements of the bright end of the UVLF at $6 \\lesssim z \\lesssim 9$, within the reach of Roman, can break degeneracies related to star formation in the most massive halos.",
-"comments": "",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA",
-"astro-ph.CO"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.16156",
-"title": "Beyond halo mass: an oriented CMB lensing test of how DESI galaxies trace the cosmic web with ACT and DESI",
-"authors": [
-"William K. Lee",
-"Boryana Hadzhiyska"
-],
-"abstract": "The standard model of the galaxy-halo connection assumes that the galaxy content of a dark matter halo depends only on its mass. We test this assumption by stacking the Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) cosmic microwave background (CMB) lensing map around 5.3 million Dark Energy Spectroscopic Instrument (DESI) Bright Galaxy Sample galaxies at $z \\approx 0.3$, rotating each cutout so that the local cosmic-web filament, measured from the surrounding galaxies, lies along a common axis. We extract two profiles from the stack: the monopole, which gives the mean mass profile of the host groups, and the quadrupole, which measures how much of the surrounding mass lies along the web. We detect the quadrupole at 12-15$σ$. We then predict the quadrupole from a gravity-only AbacusSummit light cone, fitting the galaxy-halo connection to the monopole and letting the quadrupole follow with no free parameters. Because the prediction depends on how the galaxies that define the directions populate halos, which the lensing data do not constrain, we marginalize over their satellite fraction with a broad prior. We find the measured quadrupole 21% below the prediction, $A = 0.79 \\pm 0.07$ ($3.1σ$), at every stellar mass and radius, and the tension grows to about $4σ$ when we fix the satellite fraction to the value preferred by the small-scale counts in cells of these galaxies. No halo-mass-only model of the stacked galaxies closes the gap, even when we fit to both moments at once. We interpret the measurement as evidence that how bright galaxies trace the cosmic web depends on more than halo mass, and we list the caveats, chief among them the satellite content of the orienting galaxies, which needs an independent measurement. The oriented quadrupole is a three-point statistic of the galaxy-galaxy-lensing type, and it will sharpen quickly with upcoming data.",
-"comments": "16 pages, 3 figures",
-"journal_ref": "",
-"categories": [
-"astro-ph.CO",
-"astro-ph.GA"
-],
-"primary": "astro-ph.CO",
-"kind": "new"
-},
-{
-"id": "2612.17193",
-"title": "Enclosed Dark Matter Mass and the Stellar Mass-to-Size Ratio in Nearby Galaxies",
-"authors": [
-"Zhicheng He",
-"Enci Wang",
-"Yu Rong"
-],
-"abstract": "Stellar mass is commonly used to compare the dark matter content of galaxies, but how much does galaxy size tell us about the dark matter mass enclosed within a fixed physical radius? Using published dynamical mass estimates for 136 nearby galaxies, we compare stellar mass \\(M_*\\), effective radius \\(R_e\\), and their ratio \\(M_*/R_e\\) as predictors of enclosed dark matter mass. At each of the four apertures (2, 5, 10, and 20~kpc), \\(M_*/R_e\\) has the largest sample Spearman coefficient (\\(ρ_{\\rm S}=0.288\\)--\\(0.460\\)). After controlling for \\(M_*\\), \\(M_*/R_e\\) remains positively associated with enclosed dark matter mass at all four apertures (partial Spearman \\(ρ=0.200\\)--\\(0.238\\)). The residual correlation with \\(M_*\\) after controlling for \\(M_*/R_e\\) is close to zero (\\(|ρ|\\leq0.065\\)). The unconditioned log--log fits are consistent with a common slope of \\(0.272\\) across the four apertures (95\\% bootstrap interval \\(0.160\\)--\\(0.389\\)). An Einasto template combines the aperture fits into a continuous estimate of the typical enclosed dark matter mass over 2--20~kpc, with its normalization scaling as \\((M_*/R_e)^{0.272}\\). The observed size dependence at fixed stellar mass provides a benchmark for testing how galaxy formation models link stellar structure to the inner dark matter distribution.",
-"comments": "8 pages, 3 figures",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.17222",
-"title": "Stellar streams as a way to classify the tiniest satellites of the Milky Way",
-"authors": [
-"Ze'ev Vladimir",
-"Andrey Kravtsov",
-"Neal Dalal"
-],
-"abstract": "Compelling classification of the tiniest satellites of the Milky Way, such as the UNIONS1/Ursa Major III (U1/UMaIII) system, has proved to be elusive so far. We present $N$-body simulations of the U1/UMaIII as a star cluster, exploring the impact of stellar and orbit model choices on its required initial mass and evolution. We find that to survive until the present, the cluster must have started with the mass of $\\approx 2.6\\times10^3-3.4\\times10^4\\,M_\\odot$, nearly all of which now resides in a stellar stream along its orbit. The required initial mass is higher in models that retain a larger fraction of massive remnants due to their well-known role in accelerating mass loss. The initial size and binary fraction are also important factors: clusters of smaller size ($r_{\\rm h,0}\\lesssim 1\\,\\rm pc$) and higher binary fraction require smaller initial mass due to a smaller number of massive remnants. Evolution of the MW potential and inclusion of the Large Magellanic Cloud reduce the required initial mass by another $\\approx 30\\%$. Even in the most conservative models, the total stream mass should be $\\gtrsim 2600\\, M_\\odot$ and there should be $\\gtrsim 80$ observable stream stars within $\\pm 3^\\circ$ of the remnant. Detecting the stream of the predicted prominence and mass should provide a way to distinguish between cluster and galaxy interpretations of U1/UMaIII and other tiny stellar satellites orbiting near the Milky Way.",
-"comments": "13 pages, 7 figures",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.17300",
-"title": "Testing Milky Way Satellite Candidates Identified in Legacy Surveys Imaging with Gaia DR4 Proper Motions",
-"authors": [
-"Risa H. Wechsler"
-],
-"abstract": "Faint concentrations of stars in imaging surveys can be Milky Way satellites, chance alignments, or unrelated stellar populations. We use Gaia DR4 astrometry to test 160 satellite candidates from a search of DESI Legacy Imaging Surveys DR11. Around each candidate we count Gaia sources whose parallaxes and proper motions are compatible with its distance, and find the largest group sharing a proper motion. A candidate passes if, for each count, at most two of 300 nearby apertures match or exceed its count. Of 96 known satellites and star clusters recovered by the search, 59 pass; 11 of 2,303 held-out imaging peaks outside the masks around known systems pass (0.48%). Eight candidates pass, where the control samples predict fewer than one. Three Gaia detections trace other populations: a group of background quasars, sources likely associated with NGC 1395, and a young Magellanic Bridge association. Two are recent discoveries: Virgo IV, found by our search and spectroscopically confirmed in a companion Letter, and Draco III, independently reported by UNIONS. Three are new: a dwarf-galaxy candidate at 81 kpc (M_V = -3.1, r_h = 54 pc) whose co-moving group includes three blue horizontal-branch candidates, a marginal dwarf-galaxy candidate at 68 kpc (M_V = -2.3, r_h = 27 pc), and a faint star cluster candidate at 10-14 kpc (M_V = +0.9, r_h = 2.3 pc). Five of the eight also pass in Gaia DR3, and both new dwarf-galaxy candidates pass only in DR4. For most candidates that fail, imaging predicts too few members brighter than G = 21 to stand out above the local field.",
-"comments": "16 pages, 3 figures, 2 tables; data tables in the ancillary files",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-}
-]
-},
-{
-"date": "2026-12-10",
-"reviewed": true,
-"n_new": 33,
-"n_cross": 22,
-"papers": [
-{
-"id": "2612.13833",
-"title": "Dusty and Over-Pressured: High Radiation Pressures in Young, Massive Star Clusters in NGC 3256",
-"authors": [
-"Debosmita Pathak",
-"Lee Armus",
-"Sean T. Linden",
-"Adam K. Leroy",
-"Laura Lenkić",
-"Thomas Lai",
-"Vivian U",
-"Ashley. T. Barnes",
-"Kirsten L. Larson",
-"Karin M. Sandstrom",
-"Yiqing Song",
-"Todd A. Thompson",
-"L. Barcos-Muñoz",
-"Thomas Bohn",
-"V. Charmandaris",
-"Tanio Díaz-Santos",
-"Aaron S. Evans",
-"Kara N. Green",
-"Hanae Inami",
-"Makoto A. Johnstone",
-"Cristina Maria Lofaro",
-"Laura A. Lopez",
-"Jaya Nagarajan-Swenson",
-"Claudio Ricci",
-"María Sánchez-García",
-"Jiayi Sun",
-"N. Torres-Albá",
-"Paul P. van der Werf"
-],
-"abstract": "Stellar feedback (e.g., radiation, stellar winds, photo-ionization, supernovae) sets star formation efficiencies, drives cloud dispersal, shapes cluster evolution, and is highly dependent on the local environment. We present the first cluster-scale measurements of all major modes of pre-supernova stellar feedback in $\\sim$1300 young, massive star clusters in NGC 3256, the closest merging luminous infrared galaxy (LIRG). Using a combination of VLT/MUSE, HST, JWST/NIRCam, JWST/MIRI, and ALMA data, we measure the strength of stellar feedback (ultraviolet, infrared, ionizing radiation pressures, ionized gas pressure, stellar wind pressure) across NGC 3256, and compare to feedback measurements in normal star forming galaxies from the PHANGS sample. While ionized gas pressure is the dominant feedback mechanism in normal galaxies, radiation pressure dominates over ionized gas pressure in NGC 3256 (accounting for $\\gtrsim50\\%$ of the total pre-supernova feedback budget). Despite $\\sim100\\times$ higher local interstellar medium (ISM) pressures in NGC 3256 compared to PHANGS, most star clusters in NGC 3256 still appear over-pressured by about a factor of three relative to the confining ISM pressures, suggesting that pre-supernova feedback is critical for driving HII region expansion even in dense starburst environments. Only clusters in the densest regions (within $\\sim1$ kpc of either nucleus and along the overlap region, $Σ_{\\rm Mol}\\gtrsim500\\,M_\\odot\\rm\\,pc^{-2}$) appear confined by the dense ISM.",
-"comments": "13 pages, 4 figures, 1 table, accepted for publication in ApJL",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.13863",
-"title": "GLIMPSE-D: Both internal and environmental processes form the \"Bazaar\" Proto-BCG at $z=3.74$",
-"authors": [
-"Richard Pan",
-"Danilo Marchesini",
-"John Chisholm",
-"Hakim Atek",
-"Seiji Fujimoto",
-"Rohan P. Naidu",
-"Gabriel Brammer",
-"Vasily Kokorev",
-"Lukas J. Furtak",
-"Tiger Yu-Yang Hsiao",
-"Gourav Khullar",
-"Damien Korber"
-],
-"abstract": "Brightest cluster galaxies (BCGs) are thought to form most of their stars at $z>3$ in separate, gas-rich progenitors that later merge, yet few observations capture this short phase. We present \"The Bazaar\", a serendipitously discovered progenitor BCG at $z=3.74$ behind the cluster Abell S1063, observed with GLIMPSE NIRCam imaging and GLIMPSE-D NIRSpec spectroscopy. Five galaxies lie within $\\approx4''$ ($\\approx30$ kpc), and the three spectroscopically confirmed neighbors of the central galaxy lie well within the escape velocity of its halo. Prospector SED modeling gives a total stellar mass of $\\log M_\\star/M_\\odot=11.18^{+0.19}_{-0.15}$ and a halo mass of $\\log M_{\\rm h}/M_\\odot\\gtrsim12.4$, on the median track of simulated progenitor BCGs. Each member shows a different process. GLIMPSE-12654 is a compact, dusty galaxy that has recently quenched from the inside out, with AGN-like line ratios and tentative redshifted Na I D absorption that may trace inflowing gas. GLIMPSE-12657 is a merging, gas-rich neighbor that hosts a broad-line AGN with $\\log M_{\\rm BH}/M_\\odot=7.26\\pm0.06$, on the local scaling relations, and broad, blueshifted He I $\\lambda10830$ emission and tentative absorption. GLIMPSE-12645 is a low-mass satellite with a possible tidal tail that is being stripped, GLIMPSE-12656 is another low-mass satellite that is quenched, and gas 4.8 kpc from the central galaxy, GLIMPSE-12658, shows line ratios typical of shocks, which may trace a hot halo. Such short-lived phases are unlikely to coincide by chance. Instead, the compact merger synchronizes them and causally connects the internal quenching of the massive members with the environmental quenching of the low-mass satellites, within a single halo only $\\approx1.7$ Gyr after the Big Bang.",
-"comments": "25 pages, 9 figures, 3 tables. Submitted to ApJ",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.14071",
-"title": "On growing massive black holes in VESTRAL: insights from high-$z$ galaxy formation simulations with a resolved interstellar medium",
-"authors": [
-"Shalini Kurinchi-Vendhan",
-"Annalisa Pillepich",
-"Dylan Nelson",
-"Matthew C. Smith",
-"Kiara Jacob",
-"Simon C. O. Glover",
-"Ralf Klessen",
-"Tiziana Di Matteo"
-],
-"abstract": "The existence of rapidly growing supermassive black holes (SMBHs) in the early Universe challenges our understanding of black hole accretion and its interplay with the galactic environment. We present new results from the VESTRAL suite of zoom-in cosmological simulations evolved to $z \\approx 5.5$, featuring a multiphase interstellar medium (ISM) down to 10~K, star-by-star stellar evolution and feedback, and intermediate mass black holes seeded at $\\sim$1000 solar masses without repositioning nor prescriptions for dynamical friction. When adopting a Bondi-Hoyle-Lyttleton gas accretion model evolved self-consistently, the growth of SMBHs at early times is limited in VESTRAL: most black holes remain close to their initial seed mass. Using the resolved gaseous and stellar environments of these simulations as a framework, we test alternative seeding, positioning, and accretion models in post-processing to gain insight into the physical conditions required for rapid SMBH growth. By construction, these models neglect mergers and the evolving effects of SMBH accretion and feedback on the gas supply, and are therefore exploratory. Increasing seed masses, repositioning black holes to galaxy centers, or neglecting relative gas velocities enhances growth in only a small subset of cases. In contrast, torque-driven, accretion disk, and stellar-disruption models ``beyond'' Bondi would allow black holes to reach $M_\\mathrm{BH} ~\\sim 10^{7} \\: \\mathrm{M}_\\odot$ within the first billion years in galaxies with $M_\\mathrm{stellar} \\sim 10^{5} - 10^{9} \\: \\mathrm{M}_\\odot$, with super-Eddington episodes shortly after seeding, but the outcomes depend strongly on the adopted parameters. These pathways for early black hole growth can inform future implementations of SMBH accretion in simulations.",
-"comments": "To be submitted to MNRAS. 20 pages, 14 figures. Part of a series presenting first results from VESTRAL",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.15183",
-"title": "The 1.4 μm Absorption Feature in X-ray-selected AGN and LRDs: Establishing a Stellar-population Baseline",
-"authors": [
-"Yixiao Liu",
-"Roberto Maiolino",
-"Y. Sophia Dai",
-"Pierluigi Rinaldi",
-"L. G. Dahmer-Hahn",
-"Claudia Maraston",
-"Qiao Duan",
-"Jia-Sheng Huang"
-],
-"abstract": "We search for the broad rest-frame 1.4 μm absorption feature, ascribed to water, CN, and other molecular transitions, in a JWST/NIRSpec PRISM sample of 126 X-ray-selected Active Galactic Nucleus (AGN) at 0.3 < z < 2.3. The measured Equivalent Widths (EWs) span a broad range (-20 < W1.4 < 90Å) and correlate strongly with Dn4000, with a median EW reaching W1.4 ~ 60--70 Å among sources with the strongest optical breaks. Simple stellar-population (SSP) models are sufficient to reproduce both the characteristic absorption strength and the broad spectral profile observed in the X-ray-selected sample. We further compare the X-ray-selected sample with a set of quiescent galaxies. These stellar-dominated systems exhibit similar absorption strengths and spectral shapes, supporting a predominant stellar origin for the feature and establishing an empirical characteristic value of W1.4 ~ 60--70 Å. We apply the same measurement to five published intermediate redshift Little Red Dots (LRDs) with rest-frame coverage of the 1.4 μm feature. Three of them show no significant absorption feature. The remaining two LRDs appear affected by instrumental artifacts or systematics from data reduction. Based on the X-ray AGN, SSP, and quiescent galaxies, we conclude that the 1.4 μm absorption is a feature predominantly associated with evolved stellar populations in X-ray AGN hosts, providing insights into the evolutionary stage of these AGN. Current LRD spectra do not provide robust evidence for absorption that requires an additional exceptionally cool envelope, beyond ordinary stellar populations or a standard AGN continuum.",
-"comments": "14 pages, 6 figures",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.15322",
-"title": "Extracting Host Dark Matter Halos of Quasars at Intermediate Redshifts: A Combined Clustering and Luminosity Function Based Approach",
-"authors": [
-"Anirban Chowdhary",
-"Suchetana Chatterjee",
-"Dweepsa Das"
-],
-"abstract": "The halo occupation distribution (HOD) has been widely used as a framework for understanding the co-evolution of active galactic nuclei (AGN) and their host dark matter halos, but collapsing the accretion state of a halo's black hole population into a single occupation number above a luminosity threshold discards physically important information about duty cycles and fueling modes. We use a new definition of the conditional luminosity function (CLF) of AGN, a generalization of the AGN HOD, and measure it directly from the IllustrisTNG simulation over $0.1 \\le z \\le 3$. We show that a two-component model consisting of a Schechter function plus a constrained lognormal term provides a good description of the CLF across the halo mass and redshift range, with the lognormal component required to capture a bright-end excess. Using a joint Markov Chain Monte Carlo analysis of the global AGN luminosity function and real-space two-point correlation function, we investigate which components of the CLF can be identified from these complementary observables. With a simple analytic prescription for redshift evolution, the model reproduces the non-monotonic halo-mass dependence of the AGN occupation and the large-scale clustering to $z\\sim2$. This demonstrates that complete inference of the halo--AGN connection requires multiple observables with complementary sensitivity to luminosity abundance, halo environment, satellite occupation, and intra-halo spatial structure, and that physical reconstruction requires an optimal combination of observables.",
-"comments": "Accepted for publication in MNRAS",
-"journal_ref": "",
-"categories": [
-"astro-ph.CO",
-"astro-ph.GA"
-],
-"primary": "astro-ph.CO",
-"kind": "new"
-},
-{
-"id": "2612.15386",
-"title": "Bulge assembly and central star formation in massive star-forming galaxies at $z\\sim1.5$ with JWST and ALMA",
-"authors": [
-"Daichi Kashino",
-"Tomoko L. Suzuki",
-"John D. Silverman",
-"Boris S. Kalita",
-"Annagrazia Puglisi",
-"Emanuele Daddi",
-"Alvio Renzini",
-"Andreas L. Faisst",
-"Michaela Hirschmann",
-"Rion Oh",
-"Wuji Wang",
-"Rasha M. Samir"
-],
-"abstract": "We present a structural analysis of massive ($\\log(M_*/M_\\odot) > 10.6$) star-forming galaxies at $z_{\\rm spec}\\sim1.5$ in the rest-frame optical and near-infrared using JWST/NIRCam imaging from COSMOS-Web. We decompose the F444W images into bulge and disk components and evaluate the physical properties of the central regions (within 1 kpc) through SED fitting of JWST and HST photometry. The full sample was observed with ALMA in Band 7, allowing us to investigate the dust and gas properties in relation to the stellar distribution, particularly the prominence of the bulge. The bulge-to-total ratios (B/T) span a wide range, from $\\sim$0.1 to 0.8. We find little correlation between B/T and the galaxy-wide specific star formation rate (sSFR), gas fraction, or gas depletion time, suggesting that the build-up of a substantial bulge does not necessarily coincide with a reduced gas reservoir or star-formation efficiency. The ALMA dust emission is generally co-spatial with and comparable in size to the stellar bulges, and the central regions are systematically redder than the galaxies as a whole, consistent with ongoing obscured star formation. Galaxies with more prominent bulges tend to have higher central-to-galaxy-wide sSFR ratios, and their central stellar mass densities remain below those of quiescent galaxies at similar redshifts, suggesting that the bulges are still growing in situ rather than being quenched from the inside out. The central SFR-gas mass relation further suggests substantial galaxy-to-galaxy variation in the star-formation mode: while some galaxies exhibit short depletion times, many have values comparable to the galaxy-wide estimates of $\\sim$1 Gyr, suggesting that central star formation does not generally proceed in an extreme starburst mode.",
-"comments": "Submitted to PASJ",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.15439",
-"title": "Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream",
-"authors": [
-"R. H. Wechsler",
-"C. Aganze",
-"A. Chiti",
-"S. E. Koposov",
-"T. S. Li",
-"G. E. Medina",
-"N. R. Sandford",
-"J. Aguilar",
-"S. Ahlen",
-"F. Beutler",
-"D. Bianchi",
-"D. Brooks",
-"A. Carnero Rosell",
-"T. Claybaugh",
-"A. P. Cooper",
-"A. Cuceu",
-"A. de la Macorra",
-"P. Doel",
-"A. Font-Ribera",
-"J. E. Forero-Romero",
-"E. Gaztañaga",
-"Satya {Gontcho A Gontcho}",
-"G. Gutierrez",
-"M. Ishak",
-"R. Kehoe",
-"A. Kremin",
-"O. Lahav",
-"M. Landriau",
-"L. Le Guillou",
-"A. Meisner",
-"R. Miquel",
-"J. Moustakas",
-"E. Paillas",
-"W. J. Percival",
-"F. Prada",
-"I. Pérez-Ràfols",
-"C. Ravoux",
-"G. Rossi",
-"R. Ruggeri",
-"L. Samushia",
-"E. Sanchez",
-"C. Saulder",
-"D. Schlegel",
-"J. Silber",
-"M. Siudek",
-"G. Tarlé",
-"B. A. Weaver",
-"H. Zou"
-],
-"abstract": "Imaging searches for faint Milky Way satellites are complicated by the Sagittarius stream, whose old, metal-poor stars resemble satellite populations at similar distances. We report Virgo IV, a diffuse Milky Way satellite coincident with the Sagittarius leading arm, identified and characterized with Legacy Surveys imaging, Gaia astrometry, and DESI spectroscopy. RR Lyrae stars place it at 56.0 +/- 3.9 kpc, near the Sagittarius stream's distance in this region. It has M_V = -3.8 +/- 0.5, a circularized half-light radius of 149 (+25/-21) pc, and a mean surface brightness within this radius of mu_V = 30.6 +/- 0.5 mag/arcsec^2. Stars selected by their DESI velocities and Gaia proper motions, without using their positions, coincide with the photometric overdensity. Their systemic velocity, 162.2 (+1.9/-1.5) km/s, is 97 km/s above the median of nearby Sagittarius stream stars; together with the proper motion, it implies counter-rotation relative to Sagittarius, strongly disfavoring a Sagittarius-debris origin. The seven member giants have mean [Fe/H] = -2.2 +/- 0.3 and an intrinsic metallicity spread of 0.78 dex. The data favor a nonzero velocity dispersion at 2.5 sigma, with sigma_v = 3.7 (+2.2/-1.5) km/s, consistent with dwarf galaxies of similar luminosity and size. If the system is in dynamical equilibrium, this dispersion implies a mass-to-light ratio within the half-light radius of order 10^3 M_sun/L_sun, indicating a dark-matter-dominated galaxy. Its large size, low surface brightness, kinematics, and metallicities together identify Virgo IV as a dwarf galaxy rather than a star cluster. Multi-epoch spectroscopy of more giants can refine the velocity dispersion, test for binaries, and constrain the metallicity spread; deeper imaging can test whether tides produced its diffuse structure.",
-"comments": "27 pages, 7 figures, 4 tables; machine-readable tables in the ancillary files",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.13832",
-"title": "AT 2026lck: A New Galactic Recurrent Nova",
-"authors": [
-"Danielle Frostig",
-"Viraj R. Karambelkar",
-"Kishalay De",
-"Tanishk Mohan",
-"Laura Chomiuk",
-"Yuyang Chen",
-"Yize Dong",
-"S. Karthik Yadavalli",
-"Geoffrey Mo",
-"Robert Stein",
-"Salma Ibrahim",
-"Kevin Burdge",
-"F. -J. Hambsch",
-"Mansi M. Kasliwal",
-"Nathan P. Lourie",
-"Gustav Pettersson",
-"Josiah Purdum",
-"David Schiminovich",
-"Robert A. Simcoe",
-"Meghna Sitaram",
-"Ming to Suen",
-"V. Ashley Villar"
-],
-"abstract": "We present the discovery of AT 2026lck, a new Galactic recurrent nova with eruptions in 2026 and 2017, and the first discovered solely in modern time-domain surveys. AT 2026lck is the eleventh observationally confirmed Galactic recurrent nova and the most extinguished, with E(B-V) ~ 2, but extinction and gaps in coverage likely hide more. We found the 2026 eruption in a search for large-amplitude Galactic outbursts in Zwicky Transient Facility data and classified it as a nova with spectroscopy. The 2026 eruption brightened by ~7 mag to r = 13.6 and declined by three magnitudes in 53 d, slow for a recurrent nova. Its spectra show P Cygni profiles and emission extending to ~2200 km/s. Archival ASAS-SN, ATLAS, NEOWISE, and Gaia data record the decline of a 2017 eruption that closely matches the 2026 event. The two eruptions give a 9.3-yr recurrence time, one of the shortest known for Galactic recurrent novae. At the estimated distance of 4-14 kpc, AT 2026lck in quiescence is fainter in the near-infrared than recurrent novae with red-giant companions. Its quiescent photometry fits either a subgiant or lower red-giant-branch companion with an accretion disk, or a single warmer source that may be a luminous accretion disk, as in T Pyx. Distinguishing between them requires observations in confirmed quiescence. Continued time-domain surveys should find more systems like AT 2026lck, which may erupt again around 2035.",
-"comments": "17 pages, 6 figures, 4 tables. Submitted to ApJ",
-"journal_ref": "",
-"categories": [
-"astro-ph.SR",
-"astro-ph.GA",
-"astro-ph.HE"
-],
-"primary": "astro-ph.SR",
-"kind": "cross"
-},
-{
-"id": "2612.13870",
-"title": "Storms are Brewing in Orion: Substellar Dipper Candidates in the Orion Nebula Cluster",
-"authors": [
-"Matson C. Garza",
-"Andrew Vanderburg",
-"Mary Anne Limbach",
-"Brooke Kotten",
-"Melinda Soares-Furtado",
-"Allison M. McCarthy",
-"Reza Ashtari",
-"Kaylee Barrera",
-"Benjamin K. Capistrant",
-"Aarynn L. Carter",
-"Matthew De Furio",
-"Kyle Franson",
-"Maggie Ju",
-"James G. Rogers",
-"Johanna M. Vos",
-"Mikayla J. Wilson"
-],
-"abstract": "We report on the results of a search for substellar dippers in the GO 8155 JWST/NIRCam Orion Nebula Cluster observations. Light curves for F250M (and F162M when available) were obtained by fitting a synthetic stPSF model to the time series of JWST images. Out of 252 unsaturated sources, we classified 24 as dipper candidates. Fifteen of these exhibited the complex hour-scale substructure common in more massive, classical YSO dippers, while the remaining nine lacked this structure but had an anomalously high peak-to-trough amplitude ($\\geq$ 10%). These ''smooth'' dipper candidates have precedents in the dipper literature, but may also be a result of incomplete phase coverage or other astrophysical mechanisms like rotational modulation. For dual-band objects, we conducted a color-magnitude variation analysis. Some objects exhibit a linear trend consistent with extinction by small dust grains, although without more data this trend is also consistent with rotationally modulated atmospheric variability from spots or clouds; others show unexplained bluing or extreme reddening during dips. Our identified dipper candidates span a large mass range, from ~50 M_J brown dwarfs to the first planetary-mass objects (~7 M_J) showing such behavior. These objects provide a window into planet and brown dwarf formation and raise a number of questions to be answered by follow-up characterization.",
-"comments": "Accepted to ApJL; 18 pages, 8 figures. This paper is part of the ApJ Letters Focus Issue \"The First JWST Time Domain Monitoring of the Orion Nebula Cluster.\"",
-"journal_ref": "",
-"categories": [
-"astro-ph.EP",
-"astro-ph.GA",
-"astro-ph.IM",
-"astro-ph.SR"
-],
-"primary": "astro-ph.EP",
-"kind": "cross"
-},
-{
-"id": "2612.13874",
-"title": "Storms are Brewing in Orion: Nineteen Years of Imaging Confirms ONC Membership for the Candidate Exomoon Host STORM 58",
-"authors": [
-"Kyle Franson",
-"Mary Anne Limbach",
-"Andrew Vanderburg",
-"Matthew De Furio",
-"Adam Kraus",
-"Reza Ashtari",
-"Matson Garza",
-"Brooke Kotten",
-"Andrew W. Mann",
-"Allison M. McCarthy",
-"Andrew Skemer",
-"Johanna M. Vos"
-],
-"abstract": "STORM 58 is a candidate planetary-mass member of the Orion Nebula Cluster (ONC) with a JWST/NIRCam light curve that exhibits multiple dimming events consistent with transiting satellites. This interpretation depends on STORM 58 being a young ONC member rather than a foreground field brown dwarf or a background source. Here, we measure the proper motion of STORM 58 over an $18.8 \\, \\mathrm{yr}$ baseline by combining archival 2003 Keck/NIRC2 $K^\\prime$ imaging with 2022 JWST/NIRCam imaging. This yields $(μ_E,μ_N)=(1.8\\pm0.4,\\,2.2\\pm0.3)\\,\\mathrm{mas\\,yr^{-1}}$, within ${\\approx}1.5σ$ of the kinematics of other ONC sources in the field. Comparisons against three empirical foreground populations yield Bayes factors of $155$--$580$ in favor of ONC membership, corresponding to a membership probability of ${>}99.9\\%$ for a conservative prior on field contamination. We rule out a background source by comparing the extinction toward STORM 58 with that expected through OMC-1. The shape of its spectral energy distribution limits the extinction to $A_V < 12.5 \\, \\mathrm{mag}$, whereas submillimeter dust maps imply $A_V \\approx 66$--$107 \\, \\mathrm{mag}$ through OMC-1 at the position of STORM 58. Together, the proper-motion and extinction constraints establish STORM 58 as a young, planetary-mass member of the ONC and support the interpretation of its dimming events as candidate satellite transits.",
-"comments": "21 pages, 10 figures, resubmitted to ApJL. This paper is part of the ApJ Letters Focus Issue \"The First JWST Time Domain Monitoring of the Orion Nebula Cluster.\" This is paper 3 in the 4 paper subseries on the STORM 58 system",
-"journal_ref": "",
-"categories": [
-"astro-ph.EP",
-"astro-ph.GA",
-"astro-ph.SR"
-],
-"primary": "astro-ph.EP",
-"kind": "cross"
-},
-{
-"id": "2612.13877",
-"title": "Storms are Brewing in Orion: JWST Reveals Substellar Variability, Flares, Dippers, and Transiting Exomoon Candidates",
-"authors": [
-"Mary Anne Limbach",
-"Andrew Vanderburg",
-"Matthew De Furio",
-"Brooke Kotten",
-"Melinda Soares-Furtado",
-"Matson Garza",
-"Maggie Ju",
-"Allison M. McCarthy",
-"Mikayla J. Wilson",
-"Johanna M. Vos",
-"Reza Ashtari",
-"James G. Rogers",
-"Kyle Franson",
-"Madyson G. Barber",
-"Yao Tang",
-"Adam Kraus",
-"Kaylee Barrera",
-"Gabriele Cugno",
-"Aster G. Barry-Taylor",
-"Jonathan J. Fortney",
-"Andrew W. Mann",
-"Andrew Skemer",
-"Daniella Bardalez Gagliuffi",
-"Kevin B. Stevenson",
-"Aarynn L. Carter",
-"Jacqueline K. Faherty",
-"Massimo Robberto",
-"Fred C. Adams",
-"Cian O'Toole",
-"Merle A. Schrader",
-"Giovanni M. Strampelli"
-],
-"abstract": "We present the first population-scale JWST/NIRCam time-domain survey of young substellar worlds in the Orion Nebula Cluster (ONC): 36 hr of 1.6 and 2.5 $μ$m monitoring of several hundred sources spanning planetary-mass objects, brown dwarfs, and low-mass stars, with typical point-to-point precisions of ~0.5% per minute and sensitivity to variability at the parts-per-thousand level. Nearly forty of the sources have masses below $13M_{\\rm Jup}$, more than doubling the published census of planetary-mass light curves. At an age of ~1Myr and with masses of 1-100M$_{\\rm Jup}$, the objects in this survey occupy a regime where atmospheres, disks, magnetic activity, and satellite systems are still being shaped by formation. We describe our observing strategy, light curve extraction, source classification, mass-estimation framework, membership metrics, and provide an overview of the survey results. The light curves reveal widespread variability, including rotational/quasi-periodic modulations, ~25 substellar dippers, and about 10 flaring sources that provide evidence for magnetic activity into the planetary-mass regime. We also identify candidate transit events in a small number of young (sub)stellar and planetary-mass light curves. Among these is STORM 58 (host mass ~8.5M$_{\\rm Jup}$), a candidate multi-moon system with an architecture surprisingly analogous to the moons and rings of the Solar System giant planets. If the transiting systems are confirmed, they will demonstrate that young star-forming regions may provide a path towards detecting a population of substellar companions, opening an age, host-mass, and companion parameter space inaccessible to prior surveys. Together, the GO 8155 results open a new frontier for planetary-mass time-domain astrophysics.",
-"comments": "This is the first paper in the ApJ Letters Focus Issue \"The First JWST Time Domain Monitoring of the Orion Nebula Cluster,\" and this overview opens the paper series. Read it first for the methods and source parameters used throughout the series. The source catalog, sky positions, and unsaturated light curves produced by this survey are available on Zenodo at doi.org/10.5281/zenodo.24443008",
-"journal_ref": "",
-"categories": [
-"astro-ph.EP",
-"astro-ph.GA",
-"astro-ph.HE",
-"astro-ph.IM",
-"astro-ph.SR"
-],
-"primary": "astro-ph.EP",
 "kind": "cross"
 }
 ]
