@@ -1,10 +1,55 @@
 window.ARXIV_DAILY = {
-"generated": "2026-12-30T05:00",
+"generated": "2026-12-31T05:00",
 "categories": [
 "astro-ph.GA",
 "astro-ph.CO"
 ],
 "days": [
+{
+"date": "2026-12-31",
+"reviewed": true,
+"n_new": 22,
+"n_cross": 22,
+"papers": [
+{
+"id": "2612.48319",
+"title": "Rest-UV absorption along the Dn4000 sequence: MgII as a statistical tracer of evolved stellar populations",
+"authors": [
+"Cheng Cheng",
+"Jia-sheng Huang",
+"Wei-Jian Guo",
+"Weichen Wang"
+],
+"abstract": "As the 4000 Angstrom break becomes observationally inaccessible for typical optical or near-infrared spectroscopy beyond $z\\sim1.5$, identifying reliable rest-UV features is essential for characterizing evolved stellar populations at high redshifts. We aim to establish the rest-frame MgII $λ\\lambda2796,2803$ absorption doublet as a statistical tracer of evolved stellar populations by calibrating it against standard optical diagnostics. Using galaxy spectroscopy from the Dark Energy Spectroscopic Instrument (DESI) Data Release 1 at $0.4<z<0.8$, we stack galaxies in bins of the optical D$_n$4000 index. We then measure the mean equivalent widths (EWs) of MgII, MgI, and H$δ$ along the stellar-population sequence. We find that the EWs of MgII and MgI increase monotonically with D$_n$4000, while H$δ$ varies only mildly along the sequence and lies below the single-burst model predictions. The observed trends are broadly consistent with theoretical stellar population models. Strong rest-UV MgII absorption is therefore a practical population-level indicator of evolved galaxies, although it does not give a precise age for an individual object. The calibration offers a reference for narrow- and medium-band searches for strong MgII absorbers at high redshift.",
+"comments": "Submitted to A&A on October 6, 2026; received the referee report on October 29, 2026; accepted on December 17, 2026. 8 pages, 7 figures, 1 table",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.48320",
+"title": "Constraining the High-mass End of the Stellar Mass Function at $z\\sim2$ with a Wide-area Euclid Q1 Sample of Massive Red Galaxies",
+"authors": [
+"Cheng Cheng",
+"Jia-sheng Huang",
+"Haojing Yan",
+"Weichen Wang",
+"Yaru Shi"
+],
+"abstract": "We present a study of massive red galaxies at cosmic noon ($z\\sim2$) using Euclid Quick Release 1 near-infrared imaging in the North Ecliptic Pole field. A simple $Y-J$ and $J-H$ color selection isolates galaxies whose Balmer/4000 Angstrom break falls between the $Y$ and $J$ bands, targeting the progenitors of today's most massive quiescent systems. Combined with deep optical and mid-infrared data, we construct a stellar mass function over a large cosmological volume, reaching the rare high-mass regime where pencil-beam surveys are limited by small-number statistics and cosmic variance. Our measurements agree well with the massive end of the quiescent stellar mass function from deeper multi-wavelength catalogues, confirming that the simple Euclid selection captures the same dominant population. The wide survey area significantly reduces statistical uncertainties and provides a more robust census of galaxies with {$M_\\star \\gtrsim 10^{11}\\,M_\\odot$} at $z\\sim2$. Far-infrared detections indicate that dusty star-forming contaminants are not a major concern. A radial neighbor-count analysis further shows that the most massive galaxies ($\\log M_\\star/M_\\odot>11$) have an excess of similarly red neighbor galaxies on halo-like scales ($\\lesssim 75$ kpc), suggesting that environmental assembly is already underway at $z\\sim2$. These results highlight the power of wide-field space-based near-infrared surveys to bridge the gap between ultra-deep fields and statistically meaningful samples of rare objects. Future Euclid data releases, with complementary ground- and space-based observations, will sharpen constraints on the assembly and quenching of the most massive galaxies at early cosmic times.",
+"comments": "Submitted to ApJ on July 9, 2026; received the referee report on November 28, 2026; revised manuscript submitted on December 3, 2026; accepted on December 13, 2026. 16 pages, 9 figures, 1 table",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+}
+]
+},
 {
 "date": "2026-12-30",
 "reviewed": true,
@@ -433,101 +478,6 @@ window.ARXIV_DAILY = {
 ],
 "primary": "hep-th",
 "kind": "cross"
-}
-]
-},
-{
-"date": "2026-12-24",
-"reviewed": true,
-"n_new": 25,
-"n_cross": 18,
-"papers": [
-{
-"id": "2612.37915",
-"title": "RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy",
-"authors": [
-"Zheng Ma",
-"Yongda Zhu",
-"Eiichi Egami",
-"Xiaohui Fan",
-"Junyu Zhang",
-"Jiani Ding",
-"Minghao Yue",
-"Andrew J. Bunker",
-"Katherine Panebianco",
-"Yang Sun",
-"Christopher N. A. Willmer",
-"Arshia Akhtarkavan",
-"George D. Becker",
-"Jaclyn B. Champagne",
-"Tim Eifler",
-"Fabian Hervas-Peters",
-"Yu-Hsiu Huang",
-"Zhiyuan Ji",
-"Xiangyu Jin",
-"Elisabeth Krause",
-"Laura C. Keating",
-"Yongming Liang",
-"Xiaojing Lin",
-"Yichen Liu",
-"Jianwei Lyu",
-"Emily Macbeth",
-"Sangeeta Malhotra",
-"Maria Pudoka",
-"Dávid Puskás",
-"James E. Rhoads",
-"Pierluigi Rinaldi",
-"Fengwu Sun",
-"Wei Leong Tee",
-"Feige Wang",
-"Jiachuan Xu",
-"Jinyi Yang"
-],
-"abstract": "We report the discovery of a previously unrecognized dense concentration of emission-line galaxies at $z=1.41$ in the Euclid Deep Field North using Roman commissioning grism spectra. The core, OD1.4, contains 20 emission-line galaxies within a projected radius of 2 cMpc and lies within a larger structure containing 108 Roman members within 10 cMpc. Two neighboring density peaks coincide with the previously known concentration around the powerful radio galaxy 7C 1756+6520 and the quiescent galaxy candidates in EDF-N 8. These three peaks trace different galaxy populations within the complex, which also hosts seven spectroscopically confirmed active galactic nuclei, including four quasars. The broad-line AGN fraction among its Roman members is about four times the field value. Simulated structures with similar galaxy counts in the core typically grow into clusters with halo masses above $10^{14} M_\\odot$ by $z=0$. By uncovering its core, Roman reveals how the previously known radio and quiescent concentrations fit into the larger structure of an assembling protocluster complex at cosmic noon. Future Roman surveys will provide a more comprehensive view of protocluster assembly across different environments.",
-"comments": "20 pages, 8 figures, 3 tables",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.38389",
-"title": "The Formation and Quenching of Bulge-Prominent Disk Galaxies in IllustrisTNG",
-"authors": [
-"Jiantong Cui",
-"Min Bao",
-"Qiusheng Gu",
-"Lan Wang",
-"Guangquan Zeng"
-],
-"abstract": "We investigate the formation and quenching histories of massive quenched bulge-prominent disk galaxies (BPDs) using the IllustrisTNG TNG100-1 simulation. By characterizing stellar kinematics separately within and beyond the present-day stellar half-mass radius, we identify 117 BPDs at $z=0$ and construct mass-matched samples of pure-disk and spheroidal galaxies for comparison. By tracing their stellar mass assembly and merger histories, we identify three main evolutionary pathways leading to BPD formation: major mergers (53 galaxies), minor/mini mergers (34 galaxies), and secular evolution (30 galaxies), respectively. The merger-driven pathways are generally associated with mergers characterized by relatively high cold-gas fraction, a higher incidence of retrograde orbits, and smaller collision angles. Major mergers drive rapid bulge assembly through the mixing of stellar mass, whereas minor/mini mergers contribute relatively little stellar mass but may promote bulge growth by dynamically heating pre-existing stars. In both cases, the outer disk can subsequently develop or regrow. In contrast, secularly evolved BPDs develop their bulges gradually through internal processes while maintaining an extended disk. We further find that the quenching of BPDs is closely associated with the BH kinetic-mode feedback, which is followed by rapid depletion of the central cold-gas reservoir and simultaneous suppression of star formation. The median quenching timescale of BPDs is 0.46 Gyr. The diverse evolutionary histories of simulated BPDs are broadly consistent with observational features of red spiral galaxies and S0 systems, providing insights into the different pathways through which these populations form and quench across the cosmic time.",
-"comments": "submitted to ApJ; 19 pages, 9 figures",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.39326",
-"title": "Ultra-high-z JWST galaxy candidates: Redshift prior and likelihood choices in photometric selection",
-"authors": [
-"Sandeep Haridasu",
-"Giovanni Gandolfi",
-"Andrea Lapi"
-],
-"abstract": "The most extreme JWST galaxy candidates, at photometric redshifts $z\\gtrsim15$, are often selected from multimodal redshift posteriors in which a Lyman-break solution competes with lower-redshift alternatives. We quantify how the redshift prior and the treatment of faint fluxes affect the probability of a high-redshift solution, and we propose a diagnostic of the prior dependence that needs no astrophysical population prior. We compare priors uniform in redshift $z$ and in the scale factor $a=1/(1+z)$, the latter requiring no arbitrary upper redshift cut. We analyse eleven photometric candidates from the literature at $z\\simeq15$-$32$ and ten spectroscopic controls, with template fits in EAZY and with physical SED fits in GalaPy. In the EAZY analyses we compare three treatments of the faint fluxes ($|S/N|<2$), with these fluxes used as measured, set to zero at their measured uncertainty or omitted. The change of prior multiplies the posterior odds by $k\\simeq[(1+z_{\\rm low})/(1+z_{\\rm high})]^2\\simeq0.01$-$0.18$. For the family $π_n(z)\\propto(1+z)^{-n}$ with $0\\le n\\le2$, the high-redshift probability decreases monotonically, and the probabilities under the two priors, $P_a$ and $P_z$, therefore bound it from below and above for a given likelihood. With measured fluxes, two of eleven candidates in EAZY and one of ten in GalaPy have $P_a\\ge0.5$. Setting faint fluxes to zero brings the F200W-dropouts close to the probabilities of their discovery analysis and raises the number of robust candidates in EAZY from two to five. We recommend reporting $[P_a,P_z]$, the competing redshift solution, and how faint fluxes enter the likelihood for every new photometric candidate, as a guide for spectroscopic follow-up. A robust classification is still conditional on the adopted SED and noise models, as illustrated by CEERS-93316, a robust false positive in both EAZY and GalaPy analyses. (Abridged)",
-"comments": "17 pages, 8 figures, 5 tables. Submitted to A&A. Comments are welcome",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA",
-"astro-ph.CO"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
 }
 ]
 }
