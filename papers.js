@@ -1,10 +1,61 @@
 window.ARXIV_DAILY = {
-"generated": "2026-12-31T05:00",
+"generated": "2027-01-01T05:00",
 "categories": [
 "astro-ph.GA",
 "astro-ph.CO"
 ],
 "days": [
+{
+"date": "2027-01-01",
+"reviewed": true,
+"n_new": 17,
+"n_cross": 15,
+"papers": [
+{
+"id": "2612.51144",
+"title": "A Search for Little Red Dots at Cosmic Noon in the JWST-NEXUS Field with Roman Commissioning Data",
+"authors": [
+"Zhiwei Pan",
+"Yue Shen",
+"Ming-Yang Zhuang",
+"Qiaoya Wu",
+"Jason Reeves",
+"Feige Wang",
+"Yilun Ma",
+"Alex Kiely"
+],
+"abstract": "We present a systematic search for Little Red Dots (LRDs) at $1<z<4$ using Roman commissioning data in the JWST-NEXUS field around the North Ecliptic Pole, combined with public data from JWST, Euclid and Subaru. We select 18 strong LRD candidates in this redshift range, over an area of $452 \\mathrm{arcmin}^2$ with full imaging coverage from all facilities. To improve selection completeness, we combine three complementary approaches for (rest) optically red and compact sources using color-color diagrams, continuum slope diagrams, and spectral energy distribution (SED) fitting. Our results show that SED fitting is particularly effective because it captures both the V-shaped UV-optical continuum and the near-infrared turnover characteristic of high-redshift LRDs. We emphasize the necessity of deep photometry beyond 2 microns to constrain the pseudo-blackbody optical emission of LRDs and the deficit of hot dust emission that most crucially distinguish LRDs from dust-reddened active galactic nuclei. Using spectroscopic coverage from Roman prism and grism, JWST NIRCam WFSS and NIRSpec PRISM, and Euclid NISP grism, we confirm redshifts for 14 of the 18 candidates. Four LRD candidates show evidence of broad H$α$ emission, while the remaining candidates are either too faint or lack H$α$ coverage for broad-line identification. At cosmic noon ($1<z<3$), the depth of the JWST NIRCam imaging allows us to trace the rest-frame optical luminosity function down to $M_{5500}=-19$ mag. For sources brighter than this limit, we measure preliminary completeness-corrected comoving number densities of $1.13^{+2.60}_{-0.94}\\times10^{-6}$ $\\mathrm{cMpc}^{-3}$ at $1\\leq z<2$ and $11.28^{+6.37}_{-4.46}\\times10^{-6}$ $\\mathrm{cMpc}^{-3}$ at $2\\leq z<3$. We discuss the limitations of photometric LRD selection with Roman data and compare with recent results of similar LRD searches using Roman.",
+"comments": "24 pages, 13 figures. Comments are welcome!",
+"journal_ref": "",
+"categories": [
+"astro-ph.GA"
+],
+"primary": "astro-ph.GA",
+"kind": "new"
+},
+{
+"id": "2612.50031",
+"title": "Mass transfer from red giants makes old $α$-rich stars appear young",
+"authors": [
+"Jiadong Li",
+"Han-Yuan Zhang",
+"Hans-Walter Rix",
+"Yuan-Sen Ting",
+"Yu-Ting Wang",
+"Na'ama Hallakoun"
+],
+"abstract": "The Milky Way's old thick disc contains $α$-rich stars whose present-day masses imply ages of only a few billion years. These apparently young stars may be old but have gained mass from red giants through stable transfer, which could leave the donor star's core as a white dwarf in a wide orbit. We test this prediction with Gaia DR4 astrometric orbits for a LAMOST sample of apparently young $α$-rich turn-off stars and subgiants with precise age estimates. After correcting for missed orbits, we find companions with periods of 316-1,778 days around 22 per cent of these stars, compared to 4 per cent of older $α$-rich stars. The mass distribution of these unseen companions peaks sharply at $\\sim 0.5 M_\\odot$. Their masses suggest that they are white dwarfs, left after giants lost their envelopes near the red giant branch tip. The age of the thick disc and the apparent ages of the mass gainers together constrain the initial masses of the donors. For a 12 Gyr thick disc, these two clocks point to red giants born with about $1 M_\\odot$. In the LAMOST sample, the excess is concentrated in low-eccentricity orbits of 500-1,000 days. The wide orbits and the mass gained both indicate stable transfer from an initially heavier star, which recent models allow but classical stability criteria do not. In our sample, one in six apparently young $α$-rich stars has a long-period companion in excess of the normal binary population, presumably the white-dwarf remnant of a red giant. This identifies stable mass transfer as an important channel for making old stars appear young.",
+"comments": "15 pages, 7 figures, 2 tables",
+"journal_ref": "",
+"categories": [
+"astro-ph.SR",
+"astro-ph.GA"
+],
+"primary": "astro-ph.SR",
+"kind": "cross"
+}
+]
+},
 {
 "date": "2026-12-31",
 "reviewed": true,
@@ -279,204 +330,6 @@ window.ARXIV_DAILY = {
 "astro-ph.GA"
 ],
 "primary": "astro-ph.HE",
-"kind": "cross"
-}
-]
-},
-{
-"date": "2026-12-25",
-"reviewed": true,
-"n_new": 24,
-"n_cross": 13,
-"papers": [
-{
-"id": "2612.39803",
-"title": "Little Red Dots Reside in Low-Mass Dark-Matter Halos",
-"authors": [
-"Fangzhou Jiang",
-"Zixiang Jia",
-"Luis C. Ho",
-"Zihao Wang"
-],
-"abstract": "We estimate the dark-matter halo masses of Little Red Dots (LRDs) from their compact sizes and inferred stellar masses. To this end, we develop a simple physical model connecting galaxy sizes and stellar masses to halo properties, in which the gas in Toomre-unstable disk annuli forms stars. With halo spins and concentrations drawn from cosmological distributions, the model closely reproduces the observed high-redshift size--stellar mass relations and also broadly agrees with the stellar--halo mass relation from hydrodynamical simulations and empirical galaxy--halo models. We apply the model to a literature compilation of LRDs, inferring stellar masses from UV-derived star formation rates and gas-phase metallicities by inverting the star-forming main sequence and the high-redshift metallicity--mass relation, respectively. At $5<z<10$, the resulting stellar-mass distributions have medians and 16th--84th percentiles of $\\log(M_\\star/M_\\odot)=7.8_{-0.5}^{+0.5}$ and $6.8_{-1.8}^{+0.9}$, respectively, both favoring lower masses than stellar-dominated SED interpretations. The difference between the two estimates suggests that LRDs may lie slightly above the star-forming main sequence, in light of the fundamental metallicity relation. Reweighting model realizations that satisfy the LRD compactness criterion of $<0.1$ kpc to match these distributions yields halo masses of $\\log(M_{\\rm vir}/M_\\odot)=10.1_{-0.4}^{+0.5}$ and $9.2_{-0.75}^{+0.75}$, respectively. These halo masses fall below those inferred for low-luminosity active galactic nuclei and those typical of galaxy compaction, leaving room for LRD formation scenarios including direct gas collapse and self-interaction-dark-matter halo collapse. Merger-tree calculations place possible present-day descendants in halos of roughly Milky Way mass or less, raising the possibility that the Galactic nucleus preserves a relic of an early LRD phase.",
-"comments": "11 pages, 5 figures, submitted to ApJL",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA",
-"astro-ph.CO"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.40038",
-"title": "The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \\(z\\sim3.0-8.5\\)",
-"authors": [
-"Guangping Ye",
-"Huanian Zhang",
-"Chenxuan Zhang",
-"Qingwen Wu",
-"Luis C. Ho",
-"Jian-min Wang"
-],
-"abstract": "The cosmic abundance and redshift evolution of little red dots (LRDs) remain poorly constrained, owing in part to differences in the selection criteria and the resulting discrepancies among published measurements. In this work, we measure the rest-frame UV luminosity functions (LFs) of LRDs over $3.0\\leq z<8.5$, using a spectroscopy-informed deep-learning catalog, public JWST/NIRCam imaging, and archival NIRSpec spectroscopy spanning approximately $700\\,\\mathrm{arcmin^2}$. We investigate two populations: a broadly selected Full LRD sample without additional continuum-slope restrictions and its Classical V-shaped subset, comprising 298 and 185 candidates, respectively. We develop a comprehensive selection-function framework that combines empirical injection--recovery simulations, probabilistic modeling of photometric-sample purity, and corrections for incomplete spectroscopic acquisition. We derive independent photometric and spectroscopic LFs for both populations and find generally good agreement between the two estimates. The Full LRD photometric LFs exceed those of the Classical V-shaped population by factors of 1.3--1.5 at $M_{1450}\\sim-19$ and 1.6--2.8 at $M_{1450}\\sim-18$ across three broad redshift intervals. The integrated number densities over $-20.5\\leq M_{1450}<-18.5$ are highest at $z\\sim6-7$ and decline toward both lower and higher redshifts. This evolution is broadly consistent with an early black hole accretion scenario proposed for LRDs, after adjusting its normalization. Despite their different abundances, the two populations exhibit similar redshift evolution, highlighting the importance of population definitions and robust selection-function calibration in establishing the cosmic evolution of LRDs.",
-"comments": "20 pages main text, Figure 4 and 5 are the main results, sumitted",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.40201",
-"title": "Near-IR spectroscopy for DESI quasars from Roman first-look grism data",
-"authors": [
-"Qiaoya Wu",
-"Yue Shen",
-"Ming-Yang Zhuang",
-"Zhiwei Pan",
-"Jason Reeves"
-],
-"abstract": "We present 1.0-1.9 $μ$m slitless grism spectra of 715 DESI DR1 quasars observed during commissioning of the Nancy Grace Roman Space Telescope. The DESI and Roman spectra cover broad rest-frame wavelengths for these quasars, allowing comparisons of their rest UV/optical/NIR emission line properties. The Roman spectra reach a median continuum signal-to-noise ratio of 5 per pixel, and we select 446 quasars at $0.08\\lesssim z\\lesssim4.57$ with good spectral quality and at least one emission-line feature. Roman [OIII] and H$α$ lines confirm the systemic redshifts from the DESI DR1 quasar catalog (Wu & Shen 2026) out to $z\\approx2.8$, with 79% of 340 quasars agreeing within 500 km/s and 95% within 1000 km/s. Using the sample with both CIV and H$β$ coverage in DESI and Roman spectra, respectively, we show that the Eigenvector 1 (EV1) sequence established for low-redshift quasars is also present at $z\\sim2$. In addition, quasars with larger CIV blueshifts show significantly higher optical FeII/H$β$ ratios, an EV1 trend linked to the Eddington ratio. Single-epoch virial black-hole masses based on UV and optical broad lines agree overall, though individual objects can show significant scatter. We also illustrate that Roman grism observations at different position angles can sample distinct regions of spatially resolved quasar hosts, offering a potential probe of extended host galaxy emission beyond the local universe. This pilot study demonstrates the great potential of Roman grism spectroscopy combined with optical spectra from ground-based large quasar surveys, providing a way to increase the size of optical-NIR spectroscopic quasar samples by orders of magnitude with the upcoming Roman surveys.",
-"comments": "18 pages, 11 figures, 4 tables; comments and feedback are welcome",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.40508",
-"title": "Accurate stellar properties of early galaxies with JWST/NIRCam and MIRI photometry",
-"authors": [
-"Rashi Jain",
-"Christopher N. A. Willmer",
-"Yogesh Wadadekar",
-"Pralay Biswas",
-"Andrew J. Bunker"
-],
-"abstract": "We present a comprehensive analysis of the effects of adding MIRI filters on derived galaxy properties by spectral energy distribution (SED) modeling via stellar population synthesis (SPS). We combine data from the JADES and SMILES surveys, which provide photometry across 27 HST and NIRCam filters and 8 MIRI filters. We identify 3063 NIRCam sources with counterparts in MIRI within a match radius of 0.5 arcsec. We calculate photometric redshifts of this sample using EAZY but use spectroscopic redshifts when available from JADES DR4. We carry out SED modeling of galaxies using the BAGPIPES software with and without including MIRI photometry. We find that MIRI data enable breaking the age-dust degeneracy in SED modeling by directly probing the rest-frame near-infrared (NIR) bands at redshifts of $z>3$ and provide accurate rest-frame colors. We compare galaxy properties derived from both approaches and find that the stellar mass estimates are not affected by the addition of MIRI photometry to SED modeling, except for very high-mass galaxies. Star formation rates and specific star formation rates and $A_{V}$ i.e., dust content are systematically reduced, and galaxies turn out to be redder and older by the inclusion of MIRI photometry in the SED modeling due to the improved modeling of the low mass stellar population.",
-"comments": "20 pages, 11 figures, comments are welcome",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.41030",
-"title": "Spatially resolved metallicities in galaxies during the epoch of reionization from JWST NIRSpec/MSA prism spectroscopy",
-"authors": [
-"Hang Zhou",
-"Weiwen Kong",
-"Xin Wang",
-"Raymond C. Simons",
-"Karl Glazebrook",
-"Themiya Nanayakkara",
-"Ivo Labbé",
-"Yuxuan Pang",
-"Xunda Sun",
-"Shengzhe Wang",
-"Yiming Yang",
-"Chunyi Zhang",
-"Qianqiao Zhou"
-],
-"abstract": "The baryon cycle has been extensively investigated as a key driver of galaxy evolution, and the gas-phase metallicity gradient serves as a sensitive probe of the underlying processes shaping galaxy formation and assembly. In this work, we exploit JWST NIRSpec micro-shutter assembly (MSA) PRISM observations from the UNCOVER survey (GO-2561) in the Abell 2744 field, which deliver continuous spectral coverage from $0.7$ to $5.3\\,μ\\mathrm{m}$ and capture the full suite of rest frame optical emission line diagnostics for galaxies at high redshift. From this parent sample, we select five galaxies at $z>7.5$ and perform per-pixel spectral extraction along the MSA slitlets to derive spatially resolved gas-phase metallicity gradients at the pixel level. We further assess the impact of instrumental effects on the recovered metallicity gradients through forward simulations, finding that the resulting offsets follow an approximately Gaussian distribution, with standard deviations ranging from $0.050\\,\\mathrm{dex/kpc}$ to $0.056\\,\\mathrm{dex/kpc}$ across the redshift range considered. We find no clear correlation between the gas-phase metallicity gradient and stellar mass with linear fits yielding only weak slopes. Our methodology demonstrates a viable pathway for efficiently performing spatially resolved analyses of large galaxy samples in the early Universe, and can be readily applied across the NIRSpec/MSA archive.",
-"comments": "13 pages, 5 figures, 1 table, submitted to ApJL",
-"journal_ref": "",
-"categories": [
-"astro-ph.GA"
-],
-"primary": "astro-ph.GA",
-"kind": "new"
-},
-{
-"id": "2612.40381",
-"title": "A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging",
-"authors": [
-"Yoon-Hyun Ryu",
-"Zhixing Li",
-"Zexuan Wu",
-"Andrew Gould",
-"Weicheng Zang",
-"Sun-Ju Chung",
-"Subo Dong",
-"Cheongho Han",
-"Chung-Uk Lee",
-"Shude Mao",
-"Qiyue Qian",
-"Yossi Shvartzvald",
-"Sean Terry",
-"Hongjing Yang"
-],
-"abstract": "We resolve the lens and source of the planetary microlensing event OGLE-2017-BLG-1434 in Keck OSIRIS adaptive optics (AO) imaging taken $Δt=8.914$ years after peak. We convert the measured heliocentric proper motion to the geocentric frame by incorporating the geocentric Einstein timescale, $t_{\\rm E}$, from the light curve, and thereby obtain both the Einstein radius, $θ_{\\rm E}= 1.335\\,{\\rm mas} \\pm 1.0\\%$, and the geocentric direction of lens-source motion, $Φ_π= 74.8^\\circ\\pm 0.6^\\circ$ (north through east). The latter is combined with the ``one-dimensional'' light-curve measurement of the vector microlens parallax, $\\boldsymbolπ_{\\rm E}$, to yield $π_{\\rm E}=0.421\\pm 1.0\\%$, and so to measurements of the host and planet masses, $M_{\\rm host} =0.390\\,M_\\odot \\pm 1.4\\%$, $m_{\\rm pl} = 7.88\\,M_\\oplus\\pm2.0\\%$, and system distance, $D_L=1.464\\,{\\rm kpc} \\pm 1.4\\%$. These results are in serious conflict with the ``traditional'' AO method based on combining $θ_{\\rm E}$ and the lens magnitude, $K_L$: several calibrations all yield $K_L$ values that are at least 0.3 mag too bright, which then imply lens masses at least 25\\% bigger than the measured mass. These cannot be resolved by the (much larger) statistical errors of the traditional method. The conflict may involve issues of calibration and/or errors in the empirical mass-luminosity relation, a set of problems that could more broadly affect the traditional method, variants of which will be used by Roman to measure the planetary mass function.",
-"comments": "26 pages, 2 Tables, 4 figures, submitted to AAS",
-"journal_ref": "",
-"categories": [
-"astro-ph.EP",
-"astro-ph.GA"
-],
-"primary": "astro-ph.EP",
-"kind": "cross"
-},
-{
-"id": "2612.41239",
-"title": "Twelve long-period black hole binaries from Gaia DR4 and archival astrometry",
-"authors": [
-"Kareem El-Badry",
-"Hans-Walter Rix",
-"Samuel Whitebook",
-"Cheyanne Shariat",
-"Casey Y. Lam",
-"Joshua D. Simon",
-"Leonardo Betancourt",
-"Kevin B. Burdge",
-"Maude Gull",
-"Jessica R. Lu",
-"Laurent Mahy",
-"Tsevi Mazeh",
-"Geoffrey Mo",
-"Johanna Müller-Horn",
-"Pranav Nagarajan",
-"Ben Pennell",
-"Dominick Rowan",
-"Sahar Shahaf",
-"Mitchel Stoop",
-"Natsuko Yamaguchi"
-],
-"abstract": "We combine Gaia DR4 epoch astrometry with archival imaging to identify 12 dormant black holes (BHs) in long-period binaries, 11 of which are new discoveries. The systems' orbital periods span 4.5--26 yr, with 10 exceeding the 5.5 yr baseline of DR4. Using archival astrometry, mostly from ground-based surveys, we detect the motion predicted by Gaia in nine systems at high significance and tighten orbital constraints on the remaining three. Our joint fits yield $3σ$ lower limits of $3.2$--$18.9\\,M_\\odot$ on the masses of the unseen companions. With Gaia alone, these limits exceed $3\\,M_\\odot$ for only six systems. The sample includes a hierarchical triple and two red giants at $\\simeq 9$ kpc. Although we imposed no cuts on metallicity or kinematics, seven of the 10 nondegenerate companion stars have $\\mathrm{[Fe/H]}\\lesssim -1$ and likely belong to the stellar halo. The four highest BH mass estimates (posterior medians of $32$--$41\\,M_\\odot$) all come from this group, though three remain sensitive to the adopted distances. The sample includes two new white dwarf (WD) + BH binaries at distances of 167 and 418 pc, for which archival astrometry raises the $3σ$ lower limits on the companion masses from below $1\\,M_\\odot$ to 5.1 and $4.8\\,M_\\odot$. The three nearest known BHs now all have WD companions. Simulations of our search suggest that WDs are $\\sim 50$ times as likely as FGK stars to have a BH companion with an orbital period between 100 d and 20 yr, and $\\gtrsim 250$ times as likely as M dwarfs. Our results demonstrate that existing ground-based imaging can extend the sensitivity of Gaia BH searches to orbital periods of decades.",
-"comments": "42 pages, 19 figures, 53+ Gaia BHs. Happy holidays",
-"journal_ref": "",
-"categories": [
-"astro-ph.SR",
-"astro-ph.GA"
-],
-"primary": "astro-ph.SR",
-"kind": "cross"
-},
-{
-"id": "2612.41389",
-"title": "Analytic Full-Shape Primordial Bispectrum from Fermion Loop at Finite Chemical Potential",
-"authors": [
-"Jingtao You",
-"Linghao Song",
-"Hong-Jian He",
-"Xingang Chen",
-"Yi Wang"
-],
-"abstract": "Computing the full primordial bispectrum generated by fermion loops at finite chemical potential has been a longstanding challenge. We derive for the first time an analytic representation of the full bispectrum induced by Majorana or Dirac fermion triangle loops with nonzero chemical potential, such as those generated by right-handed neutrinos. We obtain a compact analytic formula for the exact bispectrum whose terms can be evaluated without numerical integration. This formula covers all the momentum-triangles with nonzero sides for arbitrary masses and chemical potentials, including the folded configuration and squeezed limit as special cases. We demonstrate analytically that the bispectrum can be substantially enhanced at comparable momenta relative to the squeezed limit. We further extract the analytic background and the oscillatory Cosmological Collider (CC) signals for the full shape of momentum triangles in large-chemical-potential and small-mass limits. We identify oscillatory CC signals along three directions in the full shape function, which contains substantially richer information than the squeezed limit.",
-"comments": "",
-"journal_ref": "",
-"categories": [
-"hep-th",
-"astro-ph.CO",
-"gr-qc",
-"hep-ph"
-],
-"primary": "hep-th",
 "kind": "cross"
 }
 ]
